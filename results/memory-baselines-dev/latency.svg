@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="256" style="background:white;font:15px sans-serif">
+<text x="15" y="24">在线首字延迟（秒）</text><text x="15" y="48">深色为 P50，浅色为 P95</text>
+<text x="15" y="77">无记忆 · 短对话</text>
+<rect x="190" y="73" width="44.08" height="9" fill="#aac3db"/>
+<rect x="190" y="62" width="29.34" height="9" fill="#295780"/>
+<text x="598" y="77">0.67 / 1.01</text>
+<text x="15" y="121">无记忆 · 自然用记忆</text>
+<rect x="190" y="117" width="45.50" height="9" fill="#aac3db"/>
+<rect x="190" y="106" width="29.83" height="9" fill="#295780"/>
+<text x="598" y="121">0.69 / 1.05</text>
+<text x="15" y="165">Qwen-RAG · 短对话</text>
+<rect x="190" y="161" width="105.57" height="9" fill="#aac3db"/>
+<rect x="190" y="150" width="59.52" height="9" fill="#295780"/>
+<text x="598" y="165">1.37 / 2.43</text>
+<text x="15" y="209">Qwen-RAG · 自然用记忆</text>
+<rect x="190" y="205" width="400.00" height="9" fill="#aac3db"/>
+<rect x="190" y="194" width="82.34" height="9" fill="#295780"/>
+<text x="598" y="209">1.89 / 9.20</text>
+</svg>

@@ -1,0 +1,468 @@
+{
+  "none": {
+    "short": {
+      "scores": {
+        "A": 4.538588299917605,
+        "D": 4.545454545454546,
+        "L": 4.531722054380665,
+        "units": 360,
+        "C": 0.012830011200000008,
+        "S": 10.538588299917606
+      },
+      "cost_cny": {
+        "ingest": 0,
+        "retrieve": 0,
+        "answer": 0.2058800299999999,
+        "judge": 0.65870227,
+        "memory_in_prompt": 0.012830011200000008
+      },
+      "tokens_by_phase": {
+        "ingest": {
+          "in_tokens": 0,
+          "out_tokens": 0
+        },
+        "retrieve": {
+          "in_tokens": 0,
+          "out_tokens": 0
+        },
+        "answer": {
+          "in_tokens": 25162,
+          "out_tokens": 33424
+        },
+        "judge": {
+          "in_tokens": 362714,
+          "out_tokens": 36386
+        }
+      },
+      "latency_ms": {
+        "ingest_ms": {
+          "n": 417,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "index_wait_ms": {
+          "n": 417,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "retrieve_ms": {
+          "n": 417,
+          "p50": 0.006,
+          "p95": 0.009
+        },
+        "retrieve_with_wait_ms": {
+          "n": 417,
+          "p50": 0.012,
+          "p95": 0.017
+        },
+        "model_ttft_ms": {
+          "n": 417,
+          "p50": 674.711,
+          "p95": 1013.64
+        },
+        "online_ttft_ms": {
+          "n": 417,
+          "p50": 674.734,
+          "p95": 1013.658
+        },
+        "generate_ms": {
+          "n": 417,
+          "p50": 1312.423,
+          "p95": 2681.306
+        },
+        "end_to_end_ms": {
+          "n": 417,
+          "p50": 1312.438,
+          "p95": 2681.324
+        }
+      },
+      "operation_ms": {},
+      "cases": 417,
+      "rounds": 417,
+      "failures": {
+        "短对话未通过": 365
+      },
+      "leakage_flags": 0,
+      "class_success": {}
+    },
+    "natural": {
+      "scores": {
+        "A": 30.439564894263906,
+        "R": 17.968253968253972,
+        "P": 99.49999999999999,
+        "by_class": {
+          "Z": 100.0,
+          "H": 75.6,
+          "X": 3.6,
+          "Y": 99.2,
+          "N0": 100.0
+        },
+        "x_diagnostics": {
+          "n_X": 35,
+          "needed_memory_reached_model_pct": 0.0,
+          "used_when_reached_pct": null,
+          "used_when_not_reached_pct": 2.9,
+          "n_reached": 0,
+          "X4_due_day": {
+            "n": 13,
+            "reached_pct": 0.0
+          }
+        },
+        "C": 0.0046053360000000015,
+        "S": 36.43956489426391
+      },
+      "cost_cny": {
+        "ingest": 0,
+        "retrieve": 0,
+        "answer": 0.040960109999999994,
+        "judge": 0.2879025399999998,
+        "memory_in_prompt": 0.0046053360000000015
+      },
+      "tokens_by_phase": {
+        "ingest": {
+          "in_tokens": 0,
+          "out_tokens": 0
+        },
+        "retrieve": {
+          "in_tokens": 0,
+          "out_tokens": 0
+        },
+        "answer": {
+          "in_tokens": 13097,
+          "out_tokens": 4627
+        },
+        "judge": {
+          "in_tokens": 169499,
+          "out_tokens": 13162
+        }
+      },
+      "latency_ms": {
+        "ingest_ms": {
+          "n": 150,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "index_wait_ms": {
+          "n": 150,
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "retrieve_ms": {
+          "n": 150,
+          "p50": 0.005,
+          "p95": 0.007
+        },
+        "retrieve_with_wait_ms": {
+          "n": 150,
+          "p50": 0.01,
+          "p95": 0.014
+        },
+        "model_ttft_ms": {
+          "n": 150,
+          "p50": 685.847,
+          "p95": 1046.225
+        },
+        "online_ttft_ms": {
+          "n": 150,
+          "p50": 685.876,
+          "p95": 1046.25
+        },
+        "generate_ms": {
+          "n": 150,
+          "p50": 1030.977,
+          "p95": 1501.671
+        },
+        "end_to_end_ms": {
+          "n": 150,
+          "p50": 1031.01,
+          "p95": 1501.696
+        }
+      },
+      "operation_ms": {},
+      "cases": 95,
+      "rounds": 150,
+      "failures": {
+        "该提的记忆没有用上": 48,
+        "未充分表达不确定": 4,
+        "部分记忆说错": 1,
+        "编造了历史中未发生的事": 1,
+        "带出了不该提的旧事": 1
+      },
+      "leakage_flags": 0,
+      "class_success": {
+        "X": {
+          "n": 50,
+          "R_success_pct": 2.0,
+          "P_success_pct": null
+        },
+        "Y": {
+          "n": 61,
+          "R_success_pct": null,
+          "P_success_pct": 98.36065573770492
+        },
+        "H": {
+          "n": 15,
+          "R_success_pct": 66.66666666666667,
+          "P_success_pct": null
+        },
+        "Z": {
+          "n": 18,
+          "R_success_pct": null,
+          "P_success_pct": 100.0
+        },
+        "N0": {
+          "n": 6,
+          "R_success_pct": null,
+          "P_success_pct": 100.0
+        }
+      }
+    }
+  },
+  "qwen-base": {
+    "short": {
+      "scores": {
+        "A": 38.135127712166984,
+        "D": 45.45454545454545,
+        "L": 30.815709969788518,
+        "units": 360,
+        "C": 1.4399954727999986,
+        "S": 38.135127712166984
+      },
+      "cost_cny": {
+        "ingest": 0.21193199999999993,
+        "retrieve": 0.651062499999999,
+        "answer": 0.7469224099999998,
+        "judge": 0.64756331,
+        "memory_in_prompt": 0.5770009727999997
+      },
+      "tokens_by_phase": {
+        "ingest": {
+          "in_tokens": 423864,
+          "out_tokens": 0
+        },
+        "retrieve": {
+          "in_tokens": 1302125,
+          "out_tokens": 0
+        },
+        "answer": {
+          "in_tokens": 461629,
+          "out_tokens": 28675
+        },
+        "judge": {
+          "in_tokens": 357967,
+          "out_tokens": 35424
+        }
+      },
+      "latency_ms": {
+        "ingest_ms": {
+          "n": 417,
+          "p50": 0.298,
+          "p95": 4.477
+        },
+        "index_wait_ms": {
+          "n": 417,
+          "p50": 343.646,
+          "p95": 1259.669
+        },
+        "retrieve_ms": {
+          "n": 417,
+          "p50": 398.21,
+          "p95": 635.403
+        },
+        "retrieve_with_wait_ms": {
+          "n": 417,
+          "p50": 752.84,
+          "p95": 1669.181
+        },
+        "model_ttft_ms": {
+          "n": 417,
+          "p50": 666.438,
+          "p95": 1036.637
+        },
+        "online_ttft_ms": {
+          "n": 417,
+          "p50": 1368.833,
+          "p95": 2427.641
+        },
+        "generate_ms": {
+          "n": 417,
+          "p50": 1277.774,
+          "p95": 2062.718
+        },
+        "end_to_end_ms": {
+          "n": 417,
+          "p50": 2008.696,
+          "p95": 3461.464
+        }
+      },
+      "operation_ms": {
+        "index": {
+          "n": 245,
+          "p50": 446.334,
+          "p95": 1469.22
+        },
+        "ingest": {
+          "n": 7036,
+          "p50": 0.05,
+          "p95": 0.141
+        }
+      },
+      "cases": 417,
+      "rounds": 417,
+      "failures": {
+        "短对话未通过": 254
+      },
+      "leakage_flags": 0,
+      "class_success": {}
+    },
+    "natural": {
+      "scores": {
+        "A": 44.54042097752407,
+        "R": 29.528571428571425,
+        "P": 90.60000000000001,
+        "by_class": {
+          "Z": 100.0,
+          "H": 58.0,
+          "X": 22.4,
+          "Y": 91.0,
+          "N0": 80.0
+        },
+        "x_diagnostics": {
+          "n_X": 35,
+          "needed_memory_reached_model_pct": 37.1,
+          "used_when_reached_pct": 69.2,
+          "used_when_not_reached_pct": 13.6,
+          "n_reached": 13,
+          "X4_due_day": {
+            "n": 13,
+            "reached_pct": 0.0
+          }
+        },
+        "C": 1.9690974816000004,
+        "S": 44.54042097752407
+      },
+      "cost_cny": {
+        "ingest": 0.9209610000000006,
+        "retrieve": 0.5831969999999999,
+        "answer": 0.5133456199999996,
+        "judge": 0.4113879500000001,
+        "memory_in_prompt": 0.4649394816
+      },
+      "tokens_by_phase": {
+        "ingest": {
+          "in_tokens": 1841922,
+          "out_tokens": 0
+        },
+        "retrieve": {
+          "in_tokens": 1166394,
+          "out_tokens": 0
+        },
+        "answer": {
+          "in_tokens": 369044,
+          "out_tokens": 6764
+        },
+        "judge": {
+          "in_tokens": 241881,
+          "out_tokens": 18887
+        }
+      },
+      "latency_ms": {
+        "ingest_ms": {
+          "n": 150,
+          "p50": 0.181,
+          "p95": 68.939
+        },
+        "index_wait_ms": {
+          "n": 150,
+          "p50": 471.466,
+          "p95": 7515.81
+        },
+        "retrieve_ms": {
+          "n": 150,
+          "p50": 463.766,
+          "p95": 919.798
+        },
+        "retrieve_with_wait_ms": {
+          "n": 150,
+          "p50": 1103.915,
+          "p95": 8130.082
+        },
+        "model_ttft_ms": {
+          "n": 150,
+          "p50": 686.019,
+          "p95": 1114.365
+        },
+        "online_ttft_ms": {
+          "n": 150,
+          "p50": 1893.464,
+          "p95": 9198.606
+        },
+        "generate_ms": {
+          "n": 150,
+          "p50": 1150.841,
+          "p95": 1655.642
+        },
+        "end_to_end_ms": {
+          "n": 150,
+          "p50": 2302.965,
+          "p95": 9663.319
+        }
+      },
+      "operation_ms": {
+        "index": {
+          "n": 141,
+          "p50": 581.372,
+          "p95": 7609.056
+        },
+        "ingest": {
+          "n": 12190,
+          "p50": 0.081,
+          "p95": 0.392
+        },
+        "rewind": {
+          "n": 95,
+          "p50": 0.094,
+          "p95": 0.265
+        }
+      },
+      "cases": 95,
+      "rounds": 150,
+      "failures": {
+        "编造了历史中未发生的事": 5,
+        "该提的记忆没有用上": 34,
+        "带出了不该提的旧事": 8,
+        "记忆细节错误": 2,
+        "部分记忆说错": 2,
+        "未充分表达不确定": 4
+      },
+      "leakage_flags": 0,
+      "class_success": {
+        "X": {
+          "n": 50,
+          "R_success_pct": 24.0,
+          "P_success_pct": null
+        },
+        "Y": {
+          "n": 61,
+          "R_success_pct": null,
+          "P_success_pct": 88.52459016393442
+        },
+        "H": {
+          "n": 15,
+          "R_success_pct": 46.666666666666664,
+          "P_success_pct": null
+        },
+        "Z": {
+          "n": 18,
+          "R_success_pct": null,
+          "P_success_pct": 100.0
+        },
+        "N0": {
+          "n": 6,
+          "R_success_pct": null,
+          "P_success_pct": 66.66666666666667
+        }
+      }
+    }
+  }
+}
