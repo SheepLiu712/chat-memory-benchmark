@@ -252,8 +252,10 @@ class QwenRag(System):
         q = np.asarray(self.gw.embed([question], "retrieve", "q", query=True)[0], dtype=np.float32)
         q /= np.linalg.norm(q)
         V = np.stack(self.vecs[:n])
-        vec = np.argsort(-(V @ q), kind="stable")[:POOL].tolist()
-        pool = rrf([vec, self.bm.top(question, POOL)])[:POOL]
+        similarity = V @ q
+        vec = np.argsort(-similarity, kind="stable")[:POOL].tolist()
+        lexical = self.bm.top(question, POOL)
+        pool = rrf([vec, lexical])[:POOL]
         res = self.gw.rerank(question, [doc_text(self.turns[i]) for i in pool], "retrieve", "rr")
         ranked = sorted(res, key=lambda x: -x["relevance_score"])[:TOP_K]
         picks = sorted(pool[x["index"]] for x in ranked)
@@ -261,8 +263,19 @@ class QwenRag(System):
         blocks = [self.turns[i] for i in picks]
         text = render(blocks, [self.turns[i] for i in recent], now, self.style)
         used = sorted({self.turns[i]["turn"] for i in picks} | {self.turns[i]["turn"] for i in recent})
-        return Retrieval(text, used, {"retrieved_turns": [self.turns[i]["turn"] for i in picks],
-                                      "pool_turns": [self.turns[i]["turn"] for i in pool]})
+        meta = {"retrieved_turns": [self.turns[i]["turn"] for i in picks],
+                "pool_turns": [self.turns[i]["turn"] for i in pool]}
+        if getattr(self, "trace_candidates", False):
+            dense_rank = {idx: rank for rank, idx in enumerate(vec, 1)}
+            lexical_rank = {idx: rank for rank, idx in enumerate(lexical, 1)}
+            reranked = {pool[row["index"]]: row["relevance_score"] for row in res}
+            meta["candidates"] = [
+                {"source_turn_id": self.turns[i]["turn"], "source": self.turns[i]["source"],
+                 "text": doc_text(self.turns[i]), "cosine": float(similarity[i]),
+                 "dense_rank": dense_rank.get(i), "bm25_rank": lexical_rank.get(i),
+                 "rerank_score": reranked.get(i), "selected": i in picks}
+                for i in dict.fromkeys(pool + vec + lexical)]
+        return Retrieval(text, used, meta)
 
 
 # ---------------------------------------------------------------- baselines

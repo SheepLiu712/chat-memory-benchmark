@@ -62,3 +62,24 @@ python -m unittest discover -s ../../tests -p "test_bench22*.py"                
 ```
 
 封存集只在评分时由评测方持有；`--split sealed` 需要封存集目录。更多见 [../README.md](../README.md)。
+
+## 记忆研究对照与延迟测量
+
+从仓库根目录运行以下 PowerShell 命令。在线采集使用环境变量 `DEEPSEEK_API_KEY` 和 `DASHSCOPE_API_KEY`（或 `QWEN_API_KEY`）。输出目录须为新目录。首次验证可加 `--limit 5`，限制每个赛道、每个人物的题数。
+
+```powershell
+$env:PYTHONPATH = 'benchmark-2.2/harness'
+$env:OPENBLAS_NUM_THREADS = '1'
+python -m bench22.research --out results/my-dev
+python -m bench22.research_report --out results/my-dev
+```
+
+第一条 Python 命令运行短对话和自然用记忆两个赛道，先生成全部回复，再读取开发集评分材料判分。第二条核对题面与回复摘要，用已有判分离线生成报告。作答已齐、判分中断时，可加 `--grade-missing` 补齐。实验清单记录题号、输入文件摘要、模型与并发度。默认同时运行无记忆和 Qwen-RAG，回复和裁判均使用 DeepSeek Flash，温度为零，关闭思考。使用向量检索的方案共用 `qwen3.7-text-embedding` 和 2560 维向量。Qwen-RAG 再用 `qwen3.7-text-rerank` 重排。
+
+每轮的首字时间（TTFT）以本机网关收到首段非空正文为终点。模型首字从提交生成请求算起，在线首字从开始检索算起，完整回复延迟到本机收到全部回复为止。在线首字包含本轮触发的历史索引等待、检索、提示构造及生成首字；历史回放、判分、终端渲染、语音合成均在这个区间以外。P50 是中位数，P95 是第 95 百分位。不同服务负载、并发度和缓存命中情况都会影响测量。
+
+- `responses.jsonl` 保存原始问题、提示、回复、延迟及用量。`operations.jsonl` 保存写入、建立索引和撤销临时历史的耗时与来源。`calls.jsonl` 按题号、轮次、调用阶段记录用量和基准定价。
+- `paired.jsonl` 逐轮对齐回复、判分、候选、来源和延迟；写入耗时按同题同轮的实际操作加总。可以沿候选的向量排名、关键词排名、重排分数和最终提示核对失败发生在哪一步。评分中的记忆成本 C 使用官方价目表及提示内记忆占比估算，实际供应商账单可另行对账。
+- `报告.md`、`latency.svg` 和 `summary.json` 提供汇总、分题型结果及同题示例。自然榜 R 衡量该想起时的表现，P 衡量应克制时的表现，A 是质量分，S 再计入记忆成本。
+- 新方案在 `bench22/systems.py` 的适配器表中注册后，可用 `--new-system 名称` 同场运行。适配器应保留传入历史的 `source`，检索元数据应提供实际查询 `query`、候选列表 `candidates`，其中含记忆标识、正文、分数、来源轮和来源对象。内部新增、更新、删除可通过注入的 `record_memory_operation(操作, 来源, 耗时毫秒)` 记录。
+- 封存运行需要评测方单独提供只有题面和历史的授权题包，通过 `--release 目录 --split sealed` 采集。将回复交给授权评分方后，用 `bench22.research_report --out 结果目录 --release 目录 --official-scores 评分包.json` 离线合并。评分包声明 `split=sealed`；`boards` 给出各方案两榜成绩，`rounds` 按方案、题号和轮次给出类型、分数、评分标记和回复的 SHA-256 摘要。封存答案由评分方保管。
