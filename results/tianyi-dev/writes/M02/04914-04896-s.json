@@ -1,0 +1,79 @@
+{
+ "start": 4897,
+ "end": 4914,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是一名结构设计师，经营着自己的设计工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户坚信“结构不能省”的设计原则，对图纸细节极其较真"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲是退休钳工，对用户严谨的工作态度影响深远"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯通过手写信件与家人（妹妹、父亲）和伴侣沟通情感"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户居住在滨河花园小区，习惯骑车通勤至游仙的工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户偏好稳定的生活环境，不愿轻易搬家"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的伴侣薇薇是一名作家，两人生活默契但言语不多"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢喝浓茶，但因此常导致失眠"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户被妹妹视为味觉权威，常帮妹妹品尝和把关烘焙新品"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户性格务实，习惯用“还行”来概括生活状态"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户因周一工作繁忙及修改图纸细节而失眠"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现图纸标高基准点错误导致配筋计算偏差，并及时修正"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户指导实习生晶晶学习图纸编号和打印机维护"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下班骑车途经富乐路市场，感受市井气息"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户前往妹妹穗穗的店里品尝新研制的海盐圆餐包并给出好评"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户帮助妹妹梳理账目，指出供货商报价含糊的问题"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划给父亲回信，回应其寄来的手写安全提醒"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户深夜回家与伴侣薇薇简单交流后感到生活充实"
+  }
+ ],
+ "summary": "**2027-02-15（周一）**\n远舟凌晨因周一忙碌失眠，清晨五点多便醒，给洛天依写信。白天电话不断，图纸改两处（梁配筋、节点大样），赵总下午看现场后同意加人但节点不动。晶晶分饭、记笔记，老霍洗图板两回。晚上与薇薇各亮台灯，穗穗邀尝新配方。栗子清晨去老周修车摊讨食。下午约磊子对现场，变更单卡施工方需探口风。深夜补记公交上见“易碎”纸箱，感慨人皆抱易碎物赶路。"
+}

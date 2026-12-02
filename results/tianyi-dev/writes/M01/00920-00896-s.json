@@ -1,0 +1,43 @@
+{
+ "start": 897,
+ "end": 920,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫汤团的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户对香菜气味敏感无法接受"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户正在经历三个月的试用期考核"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢吃微麻辣口味的火锅"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周末去扫描姥姥的老相片存底"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起以前熬夜上夜班导致心悸的经历"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的猫汤团在搬家时吓得钻到床底"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户姐姐的生日是腊月初三"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午一个人吃了楼下的小火锅"
+  }
+ ],
+ "summary": "[2026-09-24] 用户与洛天依对话。用户提到下午窗口人少，整理老档案时想起姥姥的老相片，计划周末去扫描存底。用户还提到下午心口突然跳得厉害，回忆起以前熬夜上夜班的经历，医生曾叮嘱少熬夜；洛天依提醒用户注意身体，建议去医院检查，并肯定换白班、双休的好处。用户表示记着提醒，感慨换白班后作息正常，周末能安排正事。"
+}

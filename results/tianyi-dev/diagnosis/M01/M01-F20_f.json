@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-F20/f",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户借给同事小赵五十元饭钱并约定下周三归还"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

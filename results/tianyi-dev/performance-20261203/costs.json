@@ -1,0 +1,141 @@
+{
+  "currency": "CNY",
+  "basis": "公开标准价折算，忽略缓存优惠，不是实际账单；未知用量不按零费用处理。DeepSeek摘要调用按本次凌晨闲时价1.5/4.5元每百万token折算。Qwen嵌入/重排沿用基准固定价0.5元/百万token。",
+  "sources": [
+    "https://help.aliyun.com/zh/model-studio/qwen3-5-plus",
+    "https://help.aliyun.com/zh/model-studio/qwen3-6-flash",
+    "https://help.aliyun.com/en/model-studio/qwen3-7-text-embedding",
+    "https://siliconflow.cn/pricing",
+    "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "benchmark-2.2/harness/bench22/prices.json"
+  ],
+  "rates": {
+    "qwen3.5-plus": [
+      0.8,
+      4.8
+    ],
+    "qwen3.6-flash": [
+      1.2,
+      7.2
+    ],
+    "qwen3.7-text-embedding": [
+      0.5,
+      0
+    ],
+    "qwen3.7-text-rerank": [
+      0.5,
+      0
+    ],
+    "BAAI/bge-large-zh-v1.5": [
+      0,
+      0
+    ],
+    "deepseek-v4-flash-0731": [
+      1.5,
+      4.5
+    ]
+  },
+  "online_cost_scope": "两套策略相同24道配对题",
+  "groups": [
+    {
+      "system": "tianyi",
+      "phase": "retrieve",
+      "model": "qwen3.6-flash",
+      "calls": 24,
+      "input_tokens": 23608,
+      "output_tokens": 1010,
+      "estimated_cny": 0.035601600000000004,
+      "missing_usage": 0
+    },
+    {
+      "system": "tianyi",
+      "phase": "retrieve",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "calls": 50,
+      "input_tokens": 758,
+      "output_tokens": 0,
+      "estimated_cny": 0.0,
+      "missing_usage": 0
+    },
+    {
+      "system": "qwen",
+      "phase": "retrieve",
+      "model": "qwen3.7-text-embedding",
+      "calls": 24,
+      "input_tokens": 1667,
+      "output_tokens": 0,
+      "estimated_cny": 0.0008335,
+      "missing_usage": 0
+    },
+    {
+      "system": "qwen",
+      "phase": "retrieve",
+      "model": "qwen3.7-text-rerank",
+      "calls": 24,
+      "input_tokens": 144755,
+      "output_tokens": 0,
+      "estimated_cny": 0.07237750000000001,
+      "missing_usage": 0
+    },
+    {
+      "system": "tianyi",
+      "phase": "cold_ingest",
+      "model": "qwen3.5-plus",
+      "calls": 7,
+      "input_tokens": 12875,
+      "output_tokens": 676,
+      "estimated_cny": 0.0135448,
+      "missing_usage": 0
+    },
+    {
+      "system": "tianyi",
+      "phase": "cold_ingest",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "calls": 8,
+      "input_tokens": 853,
+      "output_tokens": 0,
+      "estimated_cny": 0.0,
+      "missing_usage": 0
+    },
+    {
+      "system": "tianyi",
+      "phase": "cold_ingest",
+      "model": "deepseek-v4-flash-0731",
+      "calls": 2,
+      "input_tokens": 7008,
+      "output_tokens": 298,
+      "estimated_cny": 0.011853,
+      "missing_usage": 0
+    },
+    {
+      "system": "qwen",
+      "phase": "cold_ingest",
+      "model": "qwen3.7-text-embedding",
+      "calls": 8,
+      "input_tokens": 15918,
+      "output_tokens": 0,
+      "estimated_cny": 0.007959,
+      "missing_usage": 0
+    },
+    {
+      "system": "tianyi",
+      "phase": "answer",
+      "model": "qwen3.5-plus",
+      "calls": 24,
+      "input_tokens": 18264,
+      "output_tokens": 3658,
+      "estimated_cny": 0.032169600000000007,
+      "missing_usage": 0
+    },
+    {
+      "system": "qwen",
+      "phase": "answer",
+      "model": "qwen3.5-plus",
+      "calls": 24,
+      "input_tokens": 51572,
+      "output_tokens": 4164,
+      "estimated_cny": 0.0612448,
+      "missing_usage": 0
+    }
+  ]
+}

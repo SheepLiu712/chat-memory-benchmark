@@ -1,0 +1,71 @@
+{
+ "start": 4915,
+ "end": 4936,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户从事结构设计相关工作并经营工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有个妹妹叫穗穗经营面包店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户妻子叫薇薇是作家"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户同事老霍做事严谨记性好"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户朋友磊子在工地工作口味偏辣"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户员工晶晶负责档案整理工作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚高峰从游仙驾车回小区遭遇严重拥堵"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与同事老霍因图纸方案分歧各自绘制版本"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户为赶稿的妻子多煮了一份挂面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户接到朋友磊子电话约定次日核对工地变更单"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与老霍一同前往工地现场核对节点大样图"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午与磊子共进辣子鸡午餐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午与老霍根据现场情况完成图纸修改"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户去妹妹店里购买海盐圆餐包并品尝新配方"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户安排员工晶晶将现场照片按项目归档"
+  }
+ ],
+ "summary": "**2027-02-15（周一）**\n远舟因梁柱偏心两毫米调配筋，后发现问题出在标高基准点取错，配筋无需调整。与洛天依聊起婧姐“结构不能省”的口头禅、父亲孟师傅擦卡尺的严谨，以及教晶晶看图纸、清卡纸。下午理变更单、帮妹妹过账目单，妹妹新试海盐圆餐包邀品尝。下班骑车经富乐路市场，回家与赶稿的薇薇各忙各的，曾写信放她键盘边，她夹菜回应。晚上准备回父亲手写安全提醒，从“信收到了”起头。"
+}

@@ -1,0 +1,83 @@
+{
+ "start": 3427,
+ "end": 3447,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户与老霍合伙经营一家朝西的工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的伴侣薇薇是一名网络小说作家"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户家里养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹开面包店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户父亲退休后仍常手写安全叮嘱寄给用户"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯在累的时候产生自我怀疑的念头"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认为改图纸和写作都是钻进一件事里出不来的状态"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午因朝西工作室阳光刺眼导致眼睛酸涩并修改图纸"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现楼下画室因孩子请假而异常安静"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户翻阅旧交接清单时因未归还门禁卡而感到纠结"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户整理工作室档案柜并看到晶晶标号整齐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到朋友孙哥邀请周三打球但因疲惫犹豫"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现旧图纸夹在交接清单中并感慨手画线条的认真"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户目睹伴侣薇薇熬夜写打斗戏并比划动作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到父亲寄来的手写安全提醒信"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划更换工作室老霍设备共用的插排"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回家路上淋雨并被伴侣薇薇念叨后喝到热汤"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起曾在妹妹穗穗店里躲雨并品尝新配方面包"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户准备次日接待赵总查看厂房现场及参观工作室"
+  }
+ ],
+ "summary": "**2026-12-23（周三）**\n\n凌晨远舟失眠，与洛天依聊老厂房改造方案，担心锈蚀问题，洛天依建议“检测先行”。白天与磊子去学校旧看台量测，发现三处混凝土剥落、钢筋锈红，方案递交两天未获回音，磊子建议不催。远舟写信给洛天依，倾诉日常：老霍改图三版被否、父亲寄来安全叮嘱、穗穗试新配方。深夜补记薇薇赶稿睡着，他披外套未叫醒。下午赵总来电质疑箍筋间距，远舟解释是施工队问题，挂电话手心出汗。老霍念账本，两人因开销方向不同沉默。远舟又提垫钱买测距仪一百六十八元，老霍说下月才能报，他心里不是滋味。晚上栗子踩脏旧看台草图，他反而舍不得扔。洛天依逐一宽慰，建议工具开销记账、与薇薇坦诚沟通。"
+}

@@ -1,0 +1,55 @@
+{
+ "start": 5034,
+ "end": 5036,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户居住在绵阳"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位叫薇薇的室友或同事"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫桐桐的外甥女"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位叫穗穗的妹妹或亲戚擅长烘焙"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户与老霍合伙经营一家结构设计工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户曾是一名设计院员工"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户熬夜修改梁配筋图和楼梯间布置图"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在工作室面试了一位求职者并决定试用"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的外甥女桐桐来工作室写作业并画了彩虹桥"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户品尝了穗穗做的海盐餐包"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起去年在设计院爬老电梯的经历"
+  }
+ ],
+ "summary": "**2027-02-16（周二）**\n远舟与洛天依交流了一整天的琐事与工作：凌晨梦见改梁配筋图，上午对图眼睛发酸，中午外卖迟到下楼吃面；下午工作室面试一位三十三岁求职者，期望七千，当场画梁配筋图，箍筋间距画疏一处但认错，老霍点头，定下周一试用一周。傍晚陈默师傅提醒风大早回。晚上薇薇赶稿，栗子趴腿打呼噜。远舟还分享了晒太阳看猫、酸橘子泡水、穗穗餐包反馈等日常，并感慨工作室搭伙过日子的踏实，老霍管账细，赵总报价待下周再对。"
+}

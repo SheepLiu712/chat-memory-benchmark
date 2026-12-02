@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "NAT-M01-X3-03",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户按阳历 4 月 17 日过生日"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

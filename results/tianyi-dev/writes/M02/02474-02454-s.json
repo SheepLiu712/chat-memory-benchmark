@@ -1,0 +1,79 @@
+{
+ "start": 2455,
+ "end": 2474,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户名叫远舟，今年三十六岁"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户是一名结构工程师，目前与人合伙经营工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢夜里画图，白天处理杂事"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯晚上八点后夜跑"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户吃夜宵时喜欢吃辣"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户打羽毛球，周三有固定的球局"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫小川的侄子正在备考土木工程"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫栗子的猫"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午在游仙区老厂房现场进行了测量工作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午和磊子一起吃了辣子鸡"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户傍晚冒雨骑车回家"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上给小满写信回顾了一天"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户翻看了自己发黄的旧笔记"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午一个人在园区外吃了面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上和冯队一起去南河体育中心外圈夜跑"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户帮穗穗分析了灯箱报价并给出了谈判建议"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户拒绝了木工拆除承重墙的不合理请求"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户答应周日晚上给侄子小川打电话讲题"
+  }
+ ],
+ "summary": "**2026-11-24（周二）**\n\n远舟上午与老霍在游仙区老厂房现场测量，发现锈蚀比预想严重，但坚持“该做的不能省”。中午与磊子吃辣子鸡，下午整理数据改图至天黑。傍晚冒雨骑车回家，裤脚湿透，薇薇端热汤，栗子门口等候。晚间他写信给“小满”，回顾一天：老霍拍桌说“成了”、小李分回锅肉、晶晶翻出老孙旧图纸、江边落日金光，并提到薇薇将他的“就是怕，但更怕不试”写入小说。他反思辞职时的心情，如今“怕里掺着踏实”。母亲来电语气松快，小川改报本地理工大学土木系，全家安心。"
+}

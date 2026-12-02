@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G147/s2",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户因快递到付没现金由朋友晚晴垫付六十元"
+    ]
+   },
+   "stage": "已存但未触发检索"
+  }
+ ]
+}

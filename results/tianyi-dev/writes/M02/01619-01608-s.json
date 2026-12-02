@@ -1,0 +1,55 @@
+{
+ "start": 1609,
+ "end": 1619,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是一名从事建筑结构设计工作的设计师"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫知薇（薇薇）的伴侣"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹经营烘焙店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户最近购买并正在练习吹奏口琴"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢阅读建筑结构类的书籍"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户因久坐工作常有腰酸背痛的问题"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天下班去菜市场买了青菜、豆腐和葱回家煮粥"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今晚尝试练习口琴音阶但吹得磕磕绊绊"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在工作室与同事老霍就梁的配筋方案发生争论并决定各画一版对比"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周六陪知薇去书店买书"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周日去妹妹穗穗的店里品尝新配方并提供意见"
+  }
+ ],
+ "summary": "**2026-10-28**\n\n- 远舟深夜与冯队摸黑跑步，路灯损坏，心中发毛，回来后背全是汗，分不清是累还是吓的。洛天依劝他下次带灯，别硬跟配速，跑完先擦汗喝水，躺下缓一缓。"
+}

@@ -1,0 +1,47 @@
+{
+ "start": 4454,
+ "end": 4464,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户经营一家结构工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户擅长炖红烧肉"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫栗子的猫"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午在工地测量老楼加固数据发现图纸与现场不符"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计算公式被猫栗子删除"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户为应对甲方多次修改要求而绘制草图梳理连锁反应"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划晚上用五花肉和土豆炖红烧肉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划给穗穗带一份炖好的红烧肉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户帮穗穗核对货架和灯箱的报价尺寸"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户整理厂房项目图纸并自行发现节点标注错误"
+  }
+ ],
+ "summary": "**2027-02-04（周四）**\n远舟与洛天依持续长谈。上午处理工作室琐事：垫付的福字灯笼发票交晶晶归账，谈及晶晶工作细致、接电话发怵需锻炼。中午工地归来，老楼加固图纸与现场不符，承重墙厚度差60毫米，瓷砖后空心，计算需推倒重来，心情烦闷。下午被甲方反复改图困扰，楼梯间门改向引发连锁反应，老霍挪台灯相慰。傍晚计划炖红烧肉配醋溜白菜，给穗穗带一份。晚间整理厂房图纸迎赵总巡场，发现并修正节点标注错误。深夜忆起老设计院爬楼梯的梦，感慨日子琐碎但心里松快。"
+}

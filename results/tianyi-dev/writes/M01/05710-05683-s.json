@@ -1,0 +1,47 @@
+{
+ "start": 5684,
+ "end": 5710,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户不吃香菜"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢辣口味的食物"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户住在汉中"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫汤团的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的姐姐是护士且晕血"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户被家人称为宋老师"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户目前上白班"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天骑车回家时遭遇大风天气"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的猫汤团打碎了桌上的杯子"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今晚点了辣味外卖"
+  }
+ ],
+ "summary": "[2027-02-01] 用户上午因小赵帮忙搬档案且喝冰可乐而手酸，洛天依建议别硬扛。下午表格编号差两条对不上，大厅排队到门口，罗姐出来分流，用户头大，洛天依劝其深呼吸、先办眼前一位。汤团早上五点踩脸，用户怀疑它嫌早饭晚，洛天依建议睡前放粮，并调侃猫拿脸当开饭铃。用户担心小程下午查进度，洛天依建议核出编号、如实汇报。傍晚高姐带自制饼干分给大家，用户没来得及拍照就吃完了，洛天依笑称吃完了才是尊重，建议下次先拍再吃。"
+}

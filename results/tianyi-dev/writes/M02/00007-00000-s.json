@@ -1,0 +1,43 @@
+{
+ "start": 1,
+ "end": 7,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只名叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户是一名工程师，负责图纸设计工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫薇薇的伴侣或室友正在赶稿"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢收集或欣赏旧物"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户凌晨在阳台喝茶看风景"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在小区门口看老周修车并观察旧车铃"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午陪赵总在厂房巡视消防检查"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户获得赵总对二期项目的口头合作意向"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下班顺路买了面条给薇薇吃"
+  }
+ ],
+ "summary": ""
+}

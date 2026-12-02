@@ -1,0 +1,47 @@
+{
+ "start": 4619,
+ "end": 4622,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户和薇薇住在一起"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户在设计院工作，负责结构说明和图纸审核"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢吃回锅肉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户周一早上坐公交坐过了一站"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午在工作室补完了厂房的结构说明"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午吃了泡面加榨菜"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午核对了图纸并提前下班"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户去市场买了青菜和五花肉做回锅肉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户给穗穗打电话建议她开暖风机"
+  }
+ ],
+ "summary": "**2027-02-06（周六）**\n深夜，远舟与洛天依聊了一整天生活琐事。清晨栗子挠门，上午与薇薇逛富乐路菜市场，买豆腐、青菜，周姐聊天气；中午去穗穗店里尝新试海盐圆餐包，提了底火建议，穗穗记下。下午与老孙打球三局两胜，晚上吃撑坐阳台听雨，与薇薇无言共坐。期间聊到设计院旧事，感慨如今日子琐碎却踏实，旧图纸舍不得扔，父亲养兰花三年等花开，老爷子说“养花跟养人一样得等”。最后约定明天给绿萝换土，陪薇薇逛超市。洛天依劝他别躺床上过荷载，早点歇息。"
+}

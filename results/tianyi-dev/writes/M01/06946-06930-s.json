@@ -1,0 +1,31 @@
+{
+ "start": 6931,
+ "end": 6946,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢吃辣的食物"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户不喜欢香菜"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的猫汤团把一卷纸抓碎了弄满地"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户家的洗衣机晚上发出闷响"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的朋友晚晴上夜班怕黑希望用户去陪她"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天上班因系统卡顿感到劳累"
+  }
+ ],
+ "summary": "[2027-02-26] 用户上午因系统卡顿焦虑，经洛天依安抚后完成工作并获罗姐夸奖，情绪转为轻松自得。下午闲聊中，用户分享汤团糗事预告，并提及与知瑶约好下周六上瑜伽课，约定不提体重，洛天依调侃其“掩耳盗铃”，鼓励尝试开髋新动作，并约定谁先提体重谁请吃面，氛围温馨幽默。"
+}

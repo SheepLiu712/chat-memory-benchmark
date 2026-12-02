@@ -1,0 +1,83 @@
+{
+ "start": 385,
+ "end": 414,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户的生日是农历二月十八"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢喝茉莉花茶"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有打球的爱好，常和朋友老孙约球"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户在工作室担任负责人，带领老霍、晶晶和小李等员工"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户被家人和亲近的人称为“远舟”，在工作中被称为“孟工”"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个外甥女叫桐桐"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的亲人或朋友经营餐包业务"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的妻子叫薇薇，是一名作家"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫栗子的猫"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划本周回复婧姐关于协助复核老项目的事宜"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户答应晚上陪外甥女桐桐画完一座桥的画作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周末去品尝穗穗新调制的海盐餐包并送她新本子"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划这周抽时间和朋友老孙打一场球"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户曾在工作室隔壁的半山茶事靠窗第二桌喝茶写信"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户提到母亲每周爬六楼送汤到工作室"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起初入设计院时汪科批图和婧姐教诲的经历"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户提到前天在厂房偶遇赵总并被委托核对图纸"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户提到工作室刚收到第一笔款项，账面情况好转"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户提到薇薇最近完成了打斗戏章节的写作并早睡"
+  }
+ ],
+ "summary": "**2026-09-09**\n- 远舟深夜写信分享工作室事务理顺的喜悦，老霍理清账目，薇薇交稿后比划打斗戏；洛天依提醒他给栗子开水龙头。\n- 远舟提及生日农历二月十八，薇薇要给他下面；洛天依记下，并说“又长一岁，梁还在”。\n- 远舟分享穗穗海盐餐包试新配方，洛天依建议他带上“底火再稳一点”的实在话。\n- 远舟回忆初入设计院被汪科红笔批图、婧姐“结构不能省”五字教诲，感慨传承；洛天依肯定这是行规往下传。\n- 远舟纠结是否回院帮婧姐复核老项目，洛天依建议“只帮着看不帮着改”、划清界限；远舟决定直说并等薇薇交稿后再提。\n- 远舟倒出四件心事：父亲复查、赵总二期合同、穗穗货架整理、桐桐画桥；洛天依逐一回应，并建议桐桐积木事别硬塞，用穗穗餐包补心意。"
+}

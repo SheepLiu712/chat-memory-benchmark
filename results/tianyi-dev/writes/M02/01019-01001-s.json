@@ -1,0 +1,79 @@
+{
+ "start": 1002,
+ "end": 1019,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户今年 36 岁"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户从事建筑设计或结构相关工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯下午三点才吃午饭"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有腰背容易僵硬的毛病"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户是孟家的一员"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫薇薇的伴侣，她是一名小说作者"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹，经营一家面包店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位退休的父亲，喜欢手写安全提醒"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有手机电量低时感到焦虑的习惯"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认为手上的活不能糊弄"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天参加了漫长的早会"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户将一张图纸修改了第三遍"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午在涪江边吃了碗咸汤面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户拒绝了老孙下班后打球的邀请"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午在公交车上差点坐过站"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上回家发现冰箱里只有剩菜"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划给熬夜赶稿的薇薇买清淡夜宵"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在小区门口和修车摊的老周师傅聊天"
+  }
+ ],
+ "summary": "**2026-10-05**\n- 远舟与洛天依持续通信，分享工作与生活日常：霍工夸他节点标得清楚，赵总款项到账，工作室渐入正轨；老霍用短铅笔头加班留灯。\n- 带桐桐划船遇雨，她数三遍二十块零花钱攒“积木基金”，问舅舅小时候攒钱买啥，答削铅笔小刀，桐桐嫌不如积木好。\n- 晚上赶图到八点多，晶晶等他锁门理笔记，默叔门卫室泡原味面，说“在我眼里都年轻”；等公交风凉拉上拉链。\n- 晚饭只喝萝卜汤，下午三点才吃午饭成习惯，薇薇念他吃法不像话；甲方催图说话冲，心里堵但忍下，老霍教“硬话软说”。\n- 洛天依劝他别熬夜、按时吃饭、收阳台衣服，栗子四点挠门当闹钟；远舟感叹萝卜炖烂想起母亲火候，年轻嫌、岁数念。"
+}

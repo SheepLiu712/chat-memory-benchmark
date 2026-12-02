@@ -1,0 +1,18 @@
+{
+ "version": 3,
+ "id": "M01-G093/xc1",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "证据不足或多因素"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G151/c",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户下周二将参加区政务中心全天培训"
+    ]
+   },
+   "stage": "已存但未触发检索"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "start": 2437,
+ "end": 2448,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户曾从设计院辞职，目前经营自己的工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯夜间画图、白天处理杂事的工作节奏"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫，该猫偏好鱼肉味食物且有蹲窗台预测下雨的习惯"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户骑自行车通勤，路线经过游仙段坡和江边"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位叫薇薇的伴侣，从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户父亲有手写安全提醒的习惯，母亲表达情感含蓄"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户是小川的姑父，曾鼓励小川学习物理"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与老霍核对赵总厂房结构图并确认较真的工作态度"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户将旧笔记装箱计划寄给雪松但因拖延未寄出"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户母亲来电语气变得轻松，提及父亲下棋赢过老高叔"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户得知小川决定改报绵阳本地理工大学土木系"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到小李分享的回锅肉午餐，味道像母亲做的但更辣"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与薇薇交流辞职心情，其话语被薇薇记录用于小说创作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户清晨四点半起床为猫添粮并轻手轻脚出门未吵醒薇薇"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与老霍在老旧厂房现场分头测量锈蚀梁柱数据"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午与施工方磊子共进辣子鸡午餐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午修改两版图纸直至天黑并冒雨骑车回家"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回家后喝到薇薇准备的热汤并感到一天圆满"
+  }
+ ],
+ "summary": "**2026-11-23（周一）**\n\n远舟上午到工作室补图，被电话快递等杂事打断多次，中午与老霍吃面聊账本。他反思开张时想改作息未成，最终接受“白天理杂事、夜里画图”的节奏。下午决定给桐桐画剖面图解释梁的位置，并计划将旧笔记装箱寄给雪松，因拖延未寄而自嘲。晚间薇薇赶稿，远舟泡浓茶陪伴，栗子蹲窗台看天。他还提到与薇薇在创作方法上的共鸣，老霍用短铅笔头，晶晶整理档案柜，小穗邀他尝新配方。"
+}

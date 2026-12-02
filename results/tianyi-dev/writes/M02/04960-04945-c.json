@@ -1,0 +1,79 @@
+{
+ "start": 4946,
+ "end": 4960,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是结构设计师，曾在设计院工作六年后自立门户开设工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户已婚，妻子名叫薇薇，从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个妹妹叫穗穗，经营一家店铺"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只名叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲曾是钳工，习惯手写纸条沟通"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢吃辣子鸡"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲喜欢吃不加糖的苏打饼"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户目前居住在滨河路附近"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户怀念老院的生活和爬满爬山虎的墙壁"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户凌晨两点多醒来难以入睡，在客厅坐了很久"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户梦见自己在修改梁配筋图导致惊醒"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到父亲寄来的手写信，提醒检查老楼阳台栏杆锈蚀情况"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周末去探望父亲并帮他检查栏杆"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现同事老霍因怕黑而留灯加班"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户路过曾经工作的老院大楼，下意识想爬楼梯"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划在清晨给熬夜赶稿的妻子煮面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户打算帮妹妹穗穗审核店铺更换灯箱的报价单"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户设了一个小时的闹钟补觉"
+  }
+ ],
+ "summary": "**2027-02-16（周二）**\n远舟凌晨两点多醒来睡不着，与洛天依聊了半夜。他梦见改梁配筋图，醒来后坐在客厅听车声，想起老院夜班车和父亲当年夜里给他盖被子的往事。他翻出老院爬山虎的照片，说起父亲寄纸条提醒他检查阳台栏杆，计划周末带穗穗店里的苏打饼去看父亲。还聊到老霍加班留灯怕黑、工作室自立门户的担当、从院里出来六年后的变化。天亮前他决定给薇薇煮面、帮穗穗算灯箱报价，最后定闹钟眯了一小时，起来发现薇薇已交稿睡下，准备去煮面。"
+}

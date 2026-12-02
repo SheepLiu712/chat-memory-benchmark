@@ -1,0 +1,75 @@
+{
+ "start": 1288,
+ "end": 1304,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户经营一家设计工作室，合伙人叫老霍"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个妹妹叫穗穗，开了一家面包店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的女儿叫桐桐"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的妻子叫薇薇，是一名作家"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只名叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯用铅笔记账或喜欢实在的触感"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户不擅长直接表达关心，倾向于默默陪伴"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认为给亲人寄食物比写信更能表达心意"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户周六陪女儿桐桐在工作室画画"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户周日与妹妹穗穗讨论店里的事务"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现工作室西向房间因日晒导致空调电费增加，决定安装遮阳帘"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户品尝了妹妹做的发苦的米面包并给出反馈"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户深夜看到妻子薇薇熬夜写作，为其续了浓茶但未进屋打扰"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户给在外地教书的怀安寄了一箱妹妹店里的点心"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上去妹妹的面包店探望，陪女儿桐桐画了一座桥"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户和合伙人老霍连续加班两天完成厂房改造图纸"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户得知实习生刘畅月底结束实习回校答辩"
+  }
+ ],
+ "summary": "**2026-10-14**\n\n- 远舟与洛天依（小满）分享一天：凌晨5点醒，浓茶提神，公交打盹；到单位洗冷水脸，同事说脸色差。磊子电话吼醒午休，发来变更单，远舟坚持按图施工，拒绝辣子鸡邀约。下午汪科开会批注到天黑。\n- 薇薇赶稿至两点，两人笑称“各有各的熬法”。栗子凌晨四点挠门，远舟起床开门，它转一圈就走。\n- 计划周六去警钟街老院陪父亲修台虎钳，担心配不上螺母，洛天依建议拆开看磨损、带手电，陪老爷子坐坐。\n- 薄被子没换，半夜冻醒，决定明天翻厚被子。老霍发消息说账目理好，明天回。汪科批注的节点大样已想好调整方案。"
+}

@@ -1,0 +1,6 @@
+{
+  "catalog_metadata_records": 138,
+  "catalog_json_utf8_bytes": 483646,
+  "max_history_record_utf8_bytes": 4706,
+  "note": "部署目录元数据体积检查，不等于有效唱段校验或模型token容量通过；完整Reply提示与检索模型容量还须由实现工单核验。"
+}

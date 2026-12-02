@@ -1,0 +1,27 @@
+{
+  "agent_source_commit": "82caa789e183a59015bc4c8970619eef25800f3a",
+  "source_note": "选用与原适配器接口兼容的旧策略源码；不宣称已追溯出历史质量运行的准确提交。",
+  "benchmark_commit": "7a917c2f29fcff1bc596d78390b92e3341decdfe",
+  "reply_model": "qwen3.5-plus",
+  "temperature": 0,
+  "max_tokens": 700,
+  "stream": true,
+  "sampling": "固定12道事实题及每人物6道自然A层题；自然题完整回放tail，完成后rewind。",
+  "index_restore": "旧策略复用冻结维护候选，Qwen文档嵌入可复用缓存；恢复耗时单列，不作为冷写入成本。",
+  "retrieval": "查询嵌入强制真实调用；历史文档缓存只用于恢复。",
+  "answer": "相同模型相同参数，流式实测首个非空正文；不重新判分，不覆盖历史质量记录。",
+  "ordering": "按人物、策略、截止点串行；供应商缓存可能生效，无本地回复缓存。",
+  "config_sha256": "d6ccb57a9f40a1ed4812bade7f67db262719553d290b63a375ef5c354ec8b723",
+  "interruption": "之前诊断与续跑有短暂交叠，本目录等待旧进程结束后从头串行重测；之前探测不进入本次汇总。",
+  "natural_protocol": "正式自然样本回放题目tail，查询visible_until=cutoff+tail长度，完成后rewind；先前未回放tail的记录单列exploratory，不进入正式汇总。",
+  "cost_scope": "本次清洁串行运行的24道配对题，记录所有检索及回复用量；冷写入另列。",
+  "historical_failed_writes": "恢复时保留原write-errors/M02/2143和3577的未索引状态，不重试这些既有失败或补造向量。此恢复不测冷写入。",
+  "finished_on": "2026-12-03",
+  "run_date": "2026-12-03",
+  "script_sha256_lf": {
+    "performance.py": "4172ab0d49119a9cc98d2018b396333a62adf92d8d0c33d145f456c47b2f7714",
+    "performance_report.py": "82fd089e32e6521c712b5ab7acbd38ffef7bc61dce204b90281cabccbbd21fd1",
+    "performance_write.py": "6cca3608d9ffa72214ec4b59bdf67592d5ad41d5643d60da60bf45072bd71bbe"
+  },
+  "replay_protection": "恢复历史写入仅复用冻结记录；最后补充拒绝缺失记录及禁止覆盖记录的保护，不改变本次已完成性能测量的算法。"
+}

@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G181/f",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户家中猫砂仅剩半袋，需节省使用至初四猫舍开门",
+     "用户为了省猫砂将铲屎频率调整为每天一次"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

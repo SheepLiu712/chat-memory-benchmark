@@ -1,0 +1,18 @@
+{
+ "version": 3,
+ "id": "M01-G165/g",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "来源批次未保留完整信息"
+  }
+ ]
+}

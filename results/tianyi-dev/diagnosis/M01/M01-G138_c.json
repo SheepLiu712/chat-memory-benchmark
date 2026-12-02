@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G138/c",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "不过下周三是替她，这周五下午是她替你顶窗口吧？罗姐都点头了，来回这么一换，谁也没亏。"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "start": 69,
+ "end": 84,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户讨厌香菜"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的猫汤团只喝流动的水"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户因快递吵醒后无法补觉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现猫汤团躲在纸箱里不出来"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划今晚去上夜班"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户准备在超市打折时购买夜班零食"
+  }
+ ],
+ "summary": "[2026-09-03] 用户夜班后与同事去老幺面馆吃热米皮，聊到夜班人的食堂，回家后汤团闻辣子味检查是否偷吃，用户打包凉皮存冰箱，洛天依劝其忍到明天再吃。下午用户整理档案，感叹白班比夜班舒坦。深夜用户睡不着，与洛天依编小狐狸数路灯的故事，并给汤团设定侦探社社长的角色，洛天依答应三天后续写故事。"
+}

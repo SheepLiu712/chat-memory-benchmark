@@ -1,0 +1,22 @@
+{
+ "version": 3,
+ "id": "M01-G161/i",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户每周日晚七点到九点固定与父母视频通话",
+     "用户每周日晚七点到九点与父母视频通话",
+     "用户习惯每周日 19:00-21:00 与家人视频通话"
+    ]
+   },
+   "stage": "已存但未触发检索"
+  }
+ ]
+}

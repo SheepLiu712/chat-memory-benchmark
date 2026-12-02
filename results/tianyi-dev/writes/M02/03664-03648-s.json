@@ -1,0 +1,67 @@
+{
+ "start": 3649,
+ "end": 3664,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户从事建筑或设计相关工作，常处理工地图纸和预埋件问题"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只名叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫薇薇的伴侣"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹经营店铺"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫桐桐的外甥女喜欢画画"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认为做事需要亲手比划或接触实物才能想通"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户与老霍是合伙关系"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位在高三读书的亲戚或朋友叫小川"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户因工地预留洞标高问题奔波处理返工事宜"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户看到合伙人老霍将短铅笔缠纸套继续使用"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户去市场买豆腐未果因为摊主周姐儿子回家"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户带新员工晶晶去工地现场学习图纸与实物的对应"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户母亲让韩阿姨给用户送来了热汤"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周末去妹妹穗穗店里帮忙规划隔断方案以节省成本"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户将外甥女桐桐画的关于未来房子的画夹在工作台玻璃下"
+  }
+ ],
+ "summary": "**2026-12-26（周六）**\n\n凌晨栗子挠门，远舟早起备食。白天处理工地预埋件返工，与磊子打交道，晚上薇薇煮面卧蛋。他写信回忆创业艰辛，次日睡到近十点，浇绿萝刷猫碗，下午去穗穗店里尝餐包，晚上打包给薇薇。老霍提招人，他犹豫。深夜写信倾诉失眠，与洛天依聊老霍的踏实、畅畅的进步，以及静姐画室隔断活计。次日计划去爸妈那儿陪老爷子下棋，顺路去穗穗店试吃新品，并考虑帮穗穗算烤箱回本账，桐桐想学画画的事也顺嘴问穗穗。"
+}

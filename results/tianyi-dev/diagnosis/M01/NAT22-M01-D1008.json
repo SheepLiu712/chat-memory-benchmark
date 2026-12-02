@@ -1,0 +1,54 @@
+{
+ "version": 3,
+ "id": "NAT22-M01-D1008",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "来源批次未保留完整信息"
+  },
+  {
+   "k": 1,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "来源批次未保留完整信息"
+  },
+  {
+   "k": 2,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "来源批次未保留完整信息"
+  },
+  {
+   "k": 3,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "来源批次未保留完整信息"
+  }
+ ]
+}

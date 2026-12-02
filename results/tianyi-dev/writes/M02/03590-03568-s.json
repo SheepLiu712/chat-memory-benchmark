@@ -1,0 +1,87 @@
+{
+ "start": 3569,
+ "end": 3590,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户从事建筑或工程设计相关工作，常画图和跑现场"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹开烘焙店，用户常指导她经营"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一位患阿尔茨海默症的爷爷"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢夜跑，常去体育中心"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户父亲是退休钳工，喜欢养兰花和下棋"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户女儿叫桐桐，喜欢用废纸背面画画"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户妻子叫薇薇，从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户同事老霍性格沉稳，搭档默契"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户同事晶晶做事细致但缺乏自信"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯收集工程废纸裁好给女儿画画"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户周三与磊子检查学校旧看台发现混凝土剥落"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周末回家帮父亲分盆兰花并陪其下棋"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户本周完成了三次夜跑"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明天给夜班门卫老陈送原味泡面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户妹妹穗穗的海盐餐包和花椒曲奇获得顾客订购"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明天在工作室靠窗实墙安装图纸架"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户曾陪同妹妹穗穗与虚高报价的供货商谈判"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发送短信鼓励侄子小川不要慌张"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆刚辞职创业时与老霍在空工作室等待客户的经历"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户父亲寄来手写的安全提醒纸条被用户珍藏"
+  }
+ ],
+ "summary": "**2026-12-25（周五）**\n\n远舟与洛天依从凌晨聊至深夜，话题围绕工作、家庭与生活琐事。他提及周三与磊子检查学校旧看台，发现三处混凝土剥落、钢筋锈蚀，最大处四十厘米见方，磊子拍照留证，计划十天完工，担心春节前变更单。五十九元电热水壶无发票报不了账，他自认损失，决定与晶晶说清。赵总新厂房方案改至第三稿，霍砚青洗图板解压，他感慨“方案快成赵总的了”。穗穗傍晚来工作室试海盐餐包，表皮差脆，他建议别换供货商；桐桐用废纸背面画画。默叔门卫室的一盏灯、收音机、登记本让他羡慕其安稳，感叹心气如钢筋，外头没事里头锈没锈只有自己知道。雪松深夜来电四十分钟，聊海边湿冷与手绘贺年卡，他记下新地址。栗子凌晨挠门，他醒后烧水看图纸，计划下午去穗穗店尝新配方。"
+}

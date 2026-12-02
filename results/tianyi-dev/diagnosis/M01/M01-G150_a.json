@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G150/a",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户借给朋友知遥两百元买考证资料，约定 2 月 1 日归还"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

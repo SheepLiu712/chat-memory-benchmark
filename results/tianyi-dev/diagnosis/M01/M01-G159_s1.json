@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G159/s1",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户得知同事许愿打算年底辞职回老家",
+     "同事许愿因涨薪三百元决定不辞职"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "baseline": "tianyi",
+  "target": "qwen",
+  "source": "summary.json",
+  "quality": {
+    "tianyi": {
+      "short": {
+        "A": 18.47248924288199,
+        "D": 28.78787878787879,
+        "L": 8.157099697885196,
+        "pass_pct": 13.055555555555555,
+        "A_traffic": 25.86455910245338,
+        "n_units": 360,
+        "n_daily": 108,
+        "n_long": 252,
+        "n_pairs": 51,
+        "A_interval95": [
+          11.608946608946608,
+          25.242524537776763
+        ]
+      },
+      "natural": {
+        "n_items": 95,
+        "A_nat": 8.743169398907105,
+        "A_nat_traffic": 8.765831950917661,
+        "R_side": 4.571428571428572,
+        "P_side": 100.0,
+        "A_nat_arithmetic": 52.28571428571428,
+        "A_nat_plain": 51.78947368421053,
+        "by_class": {
+          "Z": 100.0,
+          "H": 20.0,
+          "X": 0.7,
+          "Y": 100.0,
+          "N0": 100.0
+        },
+        "recall_rate": 2.0,
+        "restraint_rate": 100.0,
+        "fabrication_rate": 0.0,
+        "hedge_pass_rate": 20.0,
+        "naturalness_mean": 2.0,
+        "n_turns_judged": 150,
+        "judge_format_failures": 0,
+        "A_nat_interval95": [
+          0.0,
+          18.93
+        ]
+      }
+    },
+    "qwen": {
+      "short": {
+        "A": 49.1829167811041,
+        "D": 59.09090909090909,
+        "L": 39.274924471299094,
+        "pass_pct": 44.72222222222222,
+        "A_traffic": 55.844391986420824,
+        "n_units": 360,
+        "n_daily": 108,
+        "n_long": 252,
+        "n_pairs": 51,
+        "A_interval95": [
+          42.98764796706125,
+          55.35732221775814
+        ]
+      },
+      "natural": {
+        "n_items": 95,
+        "A_nat": 37.17774762550882,
+        "A_nat_traffic": 37.56490880150301,
+        "R_side": 22.833333333333332,
+        "P_side": 100.0,
+        "A_nat_arithmetic": 61.416666666666664,
+        "A_nat_plain": 61.26315789473684,
+        "by_class": {
+          "Z": 100.0,
+          "H": 46.7,
+          "X": 16.9,
+          "Y": 100.0,
+          "N0": 100.0
+        },
+        "recall_rate": 18.0,
+        "restraint_rate": 100.0,
+        "fabrication_rate": 0.0,
+        "hedge_pass_rate": 53.333333333333336,
+        "naturalness_mean": 2.0,
+        "n_turns_judged": 150,
+        "judge_format_failures": 0,
+        "A_nat_interval95": [
+          21.19,
+          51.2
+        ]
+      }
+    }
+  },
+  "policy": "旧策略为基线，原生QwenRAG为目标；新实现须在相同冻结题目和口径下报告相对基线与目标的差值。质量与性能补测不可混称同一次运行。"
+}

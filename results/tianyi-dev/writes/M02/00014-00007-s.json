@@ -1,0 +1,43 @@
+{
+ "start": 8,
+ "end": 14,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是一名建筑设计师，目前经营自己的工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯使用短铅笔头画图"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢观察桂花树并从中获得平静"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户父亲习惯手写安全提醒并要求回复确认"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天将建筑图纸改到了第三版以应对甲方的反复修改"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午和霍砚青分吃了剩米饭并尝试炒饭"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划周四或周五去穗穗的店里品尝新配方"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上给父亲打电话确认收到了安全提醒"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户从扫地阿姨的话中领悟到应对甲方修改的心态"
+  }
+ ],
+ "summary": ""
+}

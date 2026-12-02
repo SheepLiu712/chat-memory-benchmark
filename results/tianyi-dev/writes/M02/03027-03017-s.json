@@ -1,0 +1,47 @@
+{
+ "start": 3018,
+ "end": 3027,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户习惯在周日晚上不聊周一的工作，让脑子休息"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户腰部容易因搬重物和久坐而酸痛"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户吃辣但偏好微辣口味"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有先扫视图纸图签和目录再细看的习惯"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户周六睡到中午十二点才起床"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户接外甥女桐桐去江边玩并吃了米粉"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在出门前做了拉伸动作缓解腰部不适"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户分两趟完成了拖地家务"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户核查了老霍画的厂房改造节点详图并发现一处标注错误"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户给赶稿的薇薇续了浓茶"
+  }
+ ],
+ "summary": "**2026-12-11（周四）**\n远舟与洛天依的对话围绕工作琐事与生活细节展开。远舟提及老霍在审图中心走廊等了一小时，脸冻红；食品厂冷库钢架复核利润仅一成约三万二，老霍核两遍后沉默，远舟心态平稳，认为够垫房租和晶晶工资即可。例会改至周四下午四点，节奏略乱，晶晶已能修打印机卡纸。远舟中午只吃半个馒头，晚上路过江边风大，栗子蹲窗台舔爪，薇薇赶稿浓茶续水两次。远舟心态从容，计划若拿下订单请老霍吃面加蛋。"
+}

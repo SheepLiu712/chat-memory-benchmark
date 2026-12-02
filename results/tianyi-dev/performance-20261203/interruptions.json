@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "首次运行启动",
+    "error": "当前源码嵌入接口不兼容旧适配器",
+    "resolution": "改用明确记录的历史源码提交，未修改生产代码"
+  },
+  {
+    "stage": "历史索引恢复",
+    "error": "硅基流动请求超时",
+    "resolution": "保留完成样本，保留文档恢复缓存；查询嵌入仍实时请求"
+  },
+  {
+    "stage": "回复流式读取",
+    "error": "Response ended prematurely",
+    "resolution": "保留完成样本后续跑；新增逐次失败日志及含重试的延迟计量"
+  },
+  {
+    "stage": "Qwen后续请求",
+    "error": "百炼请求超时",
+    "completed": {
+      "tianyi": 18,
+      "qwen": 12
+    },
+    "resolution": "保留完成样本后续跑"
+  }
+]

@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G158/f1",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户今天陪母亲去配了一副 150 度的老花镜"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

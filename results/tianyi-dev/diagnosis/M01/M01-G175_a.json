@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G175/a",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "田恬借我一块软木瑜伽砖在家练 说这周六还她就行",
+     "被汤团当磨爪垫了 抓了好几道印子"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

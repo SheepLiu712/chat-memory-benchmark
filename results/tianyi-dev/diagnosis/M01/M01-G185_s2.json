@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G185/s2",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户的猫汤团体重增至九斤二，被米朵要求控制零食",
+     "用户养了一只名叫汤团的猫，当前体重为九斤二"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

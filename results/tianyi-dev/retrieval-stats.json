@@ -1,0 +1,45 @@
+{
+  "retrieval": {
+    "短对话": {
+      "回复轮次": 417,
+      "有查询线索但没有命中": 338,
+      "话题模型返回空线索": 60,
+      "有长期记忆进入提示": 19
+    },
+    "自然用记忆": {
+      "回复轮次": 150,
+      "有查询线索但没有命中": 114,
+      "话题模型返回空线索": 28,
+      "有长期记忆进入提示": 8
+    }
+  },
+  "paired": {
+    "短对话": {
+      "天依失败，Qwen失败": 191,
+      "天依失败，Qwen通过": 132,
+      "天依通过，Qwen通过": 82,
+      "天依通过，Qwen失败": 12
+    },
+    "自然用记忆": {
+      "得分相同": 135,
+      "Qwen较高": 14,
+      "天依较高": 1
+    }
+  },
+  "explicit_write_errors": [
+    {
+      "persona": "M02",
+      "turn": 2143,
+      "chars": 789,
+      "status": 400,
+      "message": "The parameter is invalid. Please check again."
+    },
+    {
+      "persona": "M02",
+      "turn": 3577,
+      "chars": 645,
+      "status": 400,
+      "message": "The parameter is invalid. Please check again."
+    }
+  ]
+}

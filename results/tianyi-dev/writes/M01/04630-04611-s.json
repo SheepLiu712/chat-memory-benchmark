@@ -1,0 +1,51 @@
+{
+ "start": 4612,
+ "end": 4630,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户被同事称为“宋老师”"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有上夜班的经历"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的猫名叫汤团"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢喝流动水而不喝碗里的水"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户家在大河坎"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户怀念东关老店的食物"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天因窗口人少且被罗姐夸录入快而开心"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午在档案室扶住了差点摔倒的小赵"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的猫汤团今早五点踩用户的脸并扒拉头发"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户昨晚想家但忍住没给家里打电话"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户妈妈让用户晚上不要打电话回家"
+  }
+ ],
+ "summary": "[2027-01-13] 用户与洛天依继续日常交流。早上用户纠结陶艺课报名，担心独自一人尴尬，洛天依建议先问朋友是否陪同。用户抱怨燕麦吃腻，洛天依推荐热米皮或酸辣粉，提醒别放香菜。用户提到猫半夜跑酷，洛天依建议白天多逗猫。晚上用户因周四科室年终聚餐（AA约80元）而焦虑，担心饭桌冷场和算错账，洛天依鼓励其放松，建议往话多的小赵身边凑。"
+}

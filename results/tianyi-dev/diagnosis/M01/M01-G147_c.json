@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G147/c",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "工资提前到账，当天就转了晚晴六十，外加一包鹌鹑蛋零食"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

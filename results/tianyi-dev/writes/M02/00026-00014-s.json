@@ -1,0 +1,59 @@
+{
+ "start": 15,
+ "end": 26,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是设计院的结构工程师，擅长画图和改图纸"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有个叫薇薇的伴侣，从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有个妹妹叫穗穗，经营一家烘焙店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲是退休钳工，母亲叫岳姨"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢穿旧鞋打球，舍不得拆新鞋"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢吃加了鸡蛋和葱花的炒饭"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在九月一号的秋老虎天气里爬了六层楼梯去设计院上班"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天把受潮卡纸的打印机修好了"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午吃了自己炒的鸡蛋葱花炒饭"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的朋友老孙约用户周末去打羽毛球"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天下午和老霍通了四十分钟电话讨论合伙开工作室的事"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下班前让汪科批阅了几张图纸并得到了认可"
+  }
+ ],
+ "summary": ""
+}

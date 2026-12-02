@@ -1,0 +1,63 @@
+{
+ "start": 3153,
+ "end": 3171,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的虎斑猫，猫喜欢舔水龙头的水"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户从事建筑图纸复核工作，习惯用铅笔打勾两遍确认"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户父亲退休后喜欢手写安全提醒纸条并擦拭游标卡尺"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户上班路线经过涪江大桥，冬季早晨常有雾"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户晚上工作效率比白天高，偏好安静环境"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户独自吃饭时习惯看规范书或听评书"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户烹饪技能有限，擅长煮面和炒蛋"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户工作室窗台摆放着旧木线轮、绿萝和值班表"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中标了食品厂冷库钢架复核项目并连夜核图"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "刘畅母亲赠送给用户一个老木匠使用的旧线轮"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户预约下周日带猫去诊所打疫苗"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在市场买菜时获赠周姐摊位的嫩豆腐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明天中午邀请同事晶晶一起吃饭"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今晚煮了卧蛋葱花面并分给猫一块蛋"
+  }
+ ],
+ "summary": "**2026-12-14（周一）**\n远舟与洛天依持续长谈。上午开标中标食品厂冷库钢架复核项目，下午理复核框架。晚间核图至深夜，铅笔打勾两遍确认，对赵总项目跨度省料有顾虑，抄录一段待与霍工核对。薇薇赶稿日更六千字，两人隔墙各熬各的。李静带虎斑猫“墨斗”串门，名字源自木工弹线，实为学生家长所送。远舟自省独立担责的压力，霍工主动揽下与赵总沟通工期。洛天依劝其别硬扛，多与薇薇念叨。"
+}

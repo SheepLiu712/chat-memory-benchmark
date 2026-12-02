@@ -1,0 +1,55 @@
+{
+ "start": 1705,
+ "end": 1708,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫薇薇的伴侣从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个妹妹经营餐饮店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲会手写安全提醒寄给用户"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢喝浓茶"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户目前在工作室自主创业"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天早晨在绵阳看到江面有薄雾"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午收到了十袋锚栓材料"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户中午独自吃了泡面"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午复核了厂房节点并约定下周三接待赵总巡场"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上给正在赶稿的薇薇泡了浓茶"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划本周去妹妹店里品尝海盐圆餐包"
+  }
+ ],
+ "summary": "**2026-10-29**\n\n- 远舟与洛天依深夜通信，围绕工地日常、腰酸疲惫、家庭琐事展开。远舟去现场核对标高，与磊子配合默契，险些被钢筋绊倒，被磊子拉了一把。\n- 洛天依叮嘱他安全帽系紧、走慢些，别硬扛，累了就歇。\n- 远舟提到父亲虎钳空置、螺母无下文，心里牵挂；知薇晚归赶稿，他给薇薇续水放门口。\n- 远舟计划带知薇周末出去走走，散心休息。\n- 洛天依劝他别把图纸细节带回家，先问吃没吃、累不累；远舟应下，中午喝了两碗汤，绕园区两圈，腰松快了些。\n- 晚上远舟写信说“担子压人，日子养人”，心态渐稳，洛天依赞他这说法好，劝他早点睡。"
+}

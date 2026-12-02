@@ -1,0 +1,111 @@
+{
+ "start": 4214,
+ "end": 4223,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是绵阳人"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户与薇薇同住"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户经营一家名为“拾梁”的工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的合伙人包括老霍和晶晶"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户曾就职于设计院"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯通过写信记录心事"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢收集父亲手写的信件"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户常去周姐的豆腐摊买菜"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认识开面包店的穗穗"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户认识退二线的婧姐"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户工作室位于某园区内"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯在深夜难以入睡时倾诉心绪"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户因养殖场棚架项目投标未中而感到失落"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户年前在另一条街理了发"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户完成了年前两套设计图的收尾工作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在雾天早晨下楼买了菜和豆腐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户偶遇老周并听其讲述发动机知识"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户翻阅了薇薇装有早年稿纸的铁盒"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户给正在赶稿的薇薇递水后回避"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到穗穗关于海盐圆餐包的品尝邀请"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明天上午去缴纳物业费并整理开春排期"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划去穗穗的面包店帮忙"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起当年婧姐陪自己加班重算节点的经历"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起曾安慰画坏硫酸纸的晶晶"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回忆起曾无视刘畅倒茶洒出的尴尬以保全其面子"
+  }
+ ],
+ "summary": "**2027-01-30（周五）**\n远舟深夜难眠，与洛天依倾诉投标未中的复杂心绪。他提及养殖场棚架项目因对方倾向本地熟人而落选，虽差九千元金额不大，但真正堵心的是工作室知名度不足，感叹“拾梁”刚起步，信任需靠一单一单积累。洛天依宽慰他，图纸细、报价实是攒出来的口碑，起步阶段不必与几十年老牌相比。远舟还反思报价时压紧工期可能带来的风险，老霍曾提醒留余地，他未采纳，如今正反纠结。洛天依引导他将烦恼“摆桌上”，今晚不归他管。另提及年前剪发预约在春节前三天下午三点，师傅说人多可改去另一条街的店。栗子舔水龙头的声音成了深夜唯一的踏实动静。"
+}

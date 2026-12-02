@@ -1,0 +1,39 @@
+{
+ "start": 1620,
+ "end": 1622,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户习惯在晚上十点后整理当天的思绪"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢跑步"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户从事与建筑结构相关的工作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现堤边四盏路灯损坏并拍照记录编号后致电报修"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户答应周三和老孙一起打球"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在工作室接待了一位由赵总介绍的客户并讲解了结构问题"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明晚去穗穗店里品尝新配方的餐包"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户向薇薇讲解了结构工程师的专业知识供其写作参考"
+  }
+ ],
+ "summary": "**2026-10-28**\n\n- 远舟深夜与冯队摸黑跑步，路灯损坏，心中发毛，回来后背全是汗，分不清是累还是吓的。洛天依劝他下次带灯，别硬跟配速，跑完先擦汗喝水，躺下缓一缓。"
+}

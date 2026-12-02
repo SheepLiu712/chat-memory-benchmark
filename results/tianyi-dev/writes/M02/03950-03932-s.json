@@ -1,0 +1,51 @@
+{
+ "start": 3933,
+ "end": 3950,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户从事建筑或结构设计相关工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户的父亲叫孟师傅，已退休"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户性格做事较真，容易在细节上纠结"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户与同事老霍搭档开工作室"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户习惯通过倾诉来缓解焦虑"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户因反复修改梁柱节点图纸而失眠并感到烦躁"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户早上给猫栗子添粮并看它舔水龙头"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到父亲发的手写安全提醒照片"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户煮了面条加鸡蛋和葱花当早餐"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户到工作室后请老霍帮忙解决了图纸节点问题"
+  }
+ ],
+ "summary": "**2027-01-01（周五）**\n凌晨，远舟因门厅梁柱节点改图反复、第一版被覆盖而烦躁，与洛天依倾诉。她劝他别硬抠，明天用废纸重捋思路。他提起老霍留灯及那句“你再想想”让他心里发毛，洛天依分析老霍是留余地而非不满，建议他明天顺口问“标高那边还有余地”，别猜一宿。远舟自嘲爱脑补四种结局，她点出这是职业习惯，教他直接问别排练。聊到深夜，他感慨有人能听絮叨真好，洛天依劝他放下图去睡，明早再收拾。"
+}

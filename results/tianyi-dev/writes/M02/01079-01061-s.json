@@ -1,0 +1,63 @@
+{
+ "start": 1062,
+ "end": 1079,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户是一名结构设计师，负责图纸修改与配筋核算"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有工作室，需操心房租水电及人员招聘"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户妻子叫薇薇，从事写作工作"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫穗穗的妹妹（或亲戚）经营食品店"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户同事包括老孙（爱打球）、汪科、磊子"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户开车上班但遇限号时会乘坐公交"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户偏好加班时吃热汤面等热食"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上午修改楼梯间配筋图至中午十二点二十"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下午购买并饮用热冲饮和陈皮水提神"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户收到穗穗寄来的苏打饼和陈皮快递"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户发现并修正了次梁搁置长度与墙厚不符的错误"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户晚上加班核图至九点四十后乘末班公交回家"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回家后给正在赶稿的妻子薇薇续了热水"
+  }
+ ],
+ "summary": "**2026-10-08**\n- 凌晨远舟睡不着，聊刘畅实习生的进步与留用可能，洛天依劝他顺其自然，教出去的东西孩子带得走。\n- 清晨饿醒上秤74.5公斤，比夏天重三斤，纠结减肥。汪科、老孙调侃，薇薇煮面说“我多煮的谁吃”。洛天依劝别硬撑，饭后走二十分钟。\n- 晚上决定拉薇薇一起下楼散步，碗一收就走，栗子也想溜出去。洛天依说琐碎有人听，日子就没那么沉。"
+}

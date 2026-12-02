@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G172/a",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "罗姐想推荐我去区里的窗口服务技能比赛，让我下周三前给答复，我还在纠结 [doge]"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

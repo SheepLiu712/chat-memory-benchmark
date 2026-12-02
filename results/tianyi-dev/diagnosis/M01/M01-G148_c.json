@@ -1,0 +1,22 @@
+{
+ "version": 3,
+ "id": "M01-G148/c",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "凑近了才认出来是“欠五十”仨字。小赵平时看着挺精神一小伙",
+     "你说这玩意儿要是真裱起来，他下周三来还钱的时候看见了",
+     "他下周三来还钱"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

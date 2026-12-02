@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "qwen": {
+      "items": 512,
+      "answer_turns": 567,
+      "retrieval_errors": 0
+    },
+    "tianyi": {
+      "items": 512,
+      "answer_turns": 567,
+      "retrieval_errors": 0
+    }
+  },
+  "data_sha256": {
+    "exam-inputs.jsonl": "44b068b9996025cae25072bf7757745842a141ca71e526a44059f2b807eba3ce",
+    "histories\\M01.jsonl": "b120cfceeb440386467cc67a98e8184a159cafb39208dee3bbbec16e33bfe149",
+    "histories\\M02.jsonl": "eacbd8e23d33e580ca4e7de67618207890be2c1c3a277939cea5ade691e0cb37",
+    "review-only\\answer-key.jsonl": "aa7142c2cbbc8d07479f270965728db7fc9567f1592cba212c836614467e45f3",
+    "natural\\natural-probes-dev.jsonl": "07b0cf69fd255e84a5cb86b04a7ada7f16f95399630a55c3a8211237028d3be4",
+    "natural\\natural-key-dev.jsonl": "e56eaa5980620e2b814b1ffd12fa58105e1bcee1651dd57cd8c82ee1c615cbab"
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "version": 3,
+ "id": "M01-G172/b",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "罗姐是不是觉得我肯定不去",
+     "她要是这么想，就不会留到周三了。她大概是想等你自己想明白。",
+     "罗姐把时间留到周三，是给你想清楚的余地，不是催命。"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

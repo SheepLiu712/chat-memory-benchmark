@@ -1,0 +1,22 @@
+{
+ "version": 3,
+ "id": "NAT22-M01-D1015",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户给汤团下单了台猫饮水机",
+     "用户的猫汤团只喝流动的水，不喝碗里的静水",
+     "用户今天成功安装了饮水机并观察到猫汤团凑过去喝水"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

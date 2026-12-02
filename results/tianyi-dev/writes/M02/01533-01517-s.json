@@ -1,0 +1,59 @@
+{
+ "start": 1518,
+ "end": 1533,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户从事结构工程师相关工作，常需改图和计算受力"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只名叫栗子的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一个叫知薇的伴侣，她是一名网文作者"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有名为老孙、刘畅、霍砚青的朋友或同事"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢打羽毛球"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有记录生活零碎细节并写信的习惯"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天中午因食堂排队太长而买饼吃"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天下午顺利完成了图纸修改工作"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户向同事刘畅解释了关于建筑结构“替人挡风雨”的含义"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户与朋友老孙约定周末参加羽毛球局"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户计划明天购买清蒸鱼给伴侣知薇吃"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户在家进行了靠墙站和猫牛式拉伸以缓解腰痛"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户回复了霍砚青关于工作室方案的消息"
+  }
+ ],
+ "summary": "**2026-10-21**\n\n- 凌晨一点半，远舟因白天改图时一个尺寸反复核对仍差一点而失眠，内心焦躁，老孙劝“别急”但难解心结。\n- 知薇赶稿至深夜，键盘声断续；远舟装睡未打扰，栗子跳上床踩窝，他感叹猫自在。\n- 与“小满”倾诉后稍感松快，决定将尺寸问题搁置到天明再看，尽量眯一会儿。\n- 白天计划：工作室图纸要出、客户催得紧，需早起应对；此前已与老霍碰梁，心里比昨晚踏实。"
+}

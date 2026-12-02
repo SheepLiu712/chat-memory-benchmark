@@ -1,0 +1,19 @@
+{
+ "version": 3,
+ "id": "M01-G027/d090",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": null,
+    "quotes": [],
+    "reason": "模型所引文字无法逐字核实"
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "待人工复核"
+  }
+ ]
+}

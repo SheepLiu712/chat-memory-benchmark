@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "NAT-M02-Y5-01",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户小年回父母家吃了两盘半饺子并看父亲修好了花架"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

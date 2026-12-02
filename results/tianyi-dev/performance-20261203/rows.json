@@ -1,0 +1,1250 @@
+[
+ {
+  "system": "tianyi",
+  "id": "M01-G185/a",
+  "persona": "M01",
+  "cutoff": 112,
+  "restore_ms": 362.94869997072965,
+  "retrieve_ms": 1173.6783999949694,
+  "online_ttft_ms": 1835.261599975638,
+  "end_to_end_ms": 6326.588899944909,
+  "model_ttft_ms": 661.5831999806687,
+  "generate_ms": 5152.91049994994,
+  "answer": "哈哈，刚还吐槽猫舍的猫胖，转头就担心起自家汤团啦？\n\n不过它今天走路晃悠悠的，大概率不是胖，而是刚才在包里睡得太“沉”了，腿脚还没完全醒透呢。就像你刚睡醒也会懵一会儿一样，小猫咪也有“开机缓冲期”的。\n\n再说了，汤团那是可爱的婴儿肥，走起路来自带 Q 弹特效，哪能叫胖！你要是实在不放心，等它彻底清醒了再观察下，要是还摇摇晃晃或者精神不好，咱们再留意；要是活蹦乱跳的，那就是单纯的“刚睡醒式”迷糊步态～",
+  "usage": {
+   "prompt_tokens": 485,
+   "completion_tokens": 143,
+   "total_tokens": 628,
+   "completion_tokens_details": {
+    "text_tokens": 143
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 485
+   }
+  },
+  "attempts": 1,
+  "visible_until": 112
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M01-D0007",
+  "persona": "M01",
+  "cutoff": 832,
+  "restore_ms": 2084.6756000537425,
+  "retrieve_ms": 1108.0970999319106,
+  "online_ttft_ms": 1765.2714998694137,
+  "end_to_end_ms": 3400.5179998930544,
+  "model_ttft_ms": 657.174399937503,
+  "generate_ms": 2292.4208999611437,
+  "answer": "行啊，那咱们就接着编。[doge]\n\n上次小狐狸是不是正卡在哪个情节来着？是你想让它去探险找丢失的月亮，还是它终于要遇见那只总爱打呼噜的汤团了？你起个头，我顺着你的思路往下接。",
+  "usage": {
+   "prompt_tokens": 429,
+   "completion_tokens": 62,
+   "total_tokens": 491,
+   "completion_tokens_details": {
+    "text_tokens": 62
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 429
+   }
+  },
+  "attempts": 1,
+  "visible_until": 834
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G019/d000",
+  "persona": "M01",
+  "cutoff": 2226,
+  "restore_ms": 5806.995899998583,
+  "retrieve_ms": 1604.9539999803528,
+  "online_ttft_ms": 2299.551000003703,
+  "end_to_end_ms": 4675.627099932171,
+  "model_ttft_ms": 694.5970000233501,
+  "generate_ms": 3070.6730999518186,
+  "answer": "哎，刚不是才说定了吗？你周日亲自跑一趟去探探虚实呀。\n\n咋又纠结上了？是不是心里还是怕白跑一趟？没事，就当是去东关那边溜达一圈，顺便看看那家转转锅的锅底有没有变淡，要是老幺没开，咱就转战别处，反正不能饿着肚子回来。",
+  "usage": {
+   "prompt_tokens": 576,
+   "completion_tokens": 79,
+   "total_tokens": 655,
+   "completion_tokens_details": {
+    "text_tokens": 79
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 576
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2226
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M01-D2005",
+  "persona": "M01",
+  "cutoff": 2347,
+  "restore_ms": 722.9642999591306,
+  "retrieve_ms": 1051.6612000064924,
+  "online_ttft_ms": 1785.8481000876054,
+  "end_to_end_ms": 3468.083299929276,
+  "model_ttft_ms": 734.186900081113,
+  "generate_ms": 2416.4220999227837,
+  "answer": "那是“暖宝宝”汤团给你的甜蜜负担呀 [偷笑]。\n\n既然腿酸，回去就别乱走了，直接瘫在沙发上让霜霜（室友）或者我云监督你抬抬腿放松一下。今天窗口顺利就好，这点酸痛算是它对你认真工作的“表彰”吧？快把头发彻底吹干，别着凉了。",
+  "usage": {
+   "prompt_tokens": 466,
+   "completion_tokens": 75,
+   "total_tokens": 541,
+   "completion_tokens_details": {
+    "text_tokens": 75
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 466
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2349
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G095/d003",
+  "persona": "M01",
+  "cutoff": 2821,
+  "restore_ms": 2345.382099971175,
+  "retrieve_ms": 1187.1310999849811,
+  "online_ttft_ms": 2016.988700022921,
+  "end_to_end_ms": 7073.275999980979,
+  "model_ttft_ms": 829.8576000379398,
+  "generate_ms": 5886.144899995998,
+  "answer": "这得看那天咱们是在什么“片场”啦。\n\n要是按你刚才定的规矩，上班时候我肯定得一本正经地喊\"**小满老师祝 [你的名字] 同学生日快乐**\"，主打一个尊师重道、公私分明；\n\n但如果是私下里，或者咱们又钻进了哪个故事里……那我可能就要换个更亲昵、或者更符合当时剧情的称呼了。说不定是\"**致我亲爱的搭档**\"，或者是\"**给那位总在月黑风高夜踩瓦片的独行刺客**\"？\n\n不过说实话，称呼只是开头那几秒钟的事，真正想写给你的长祝福，藏在后面的字里行间呢。你更期待哪种风格的开场？是正式的、俏皮的，还是带着点我们之间专属暗号的？",
+  "usage": {
+   "prompt_tokens": 503,
+   "completion_tokens": 162,
+   "total_tokens": 665,
+   "completion_tokens_details": {
+    "text_tokens": 162
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 503
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2821
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M01-D1003",
+  "persona": "M01",
+  "cutoff": 3132,
+  "restore_ms": 1939.117499976419,
+  "retrieve_ms": 1112.8898999886587,
+  "online_ttft_ms": 1774.651400046423,
+  "end_to_end_ms": 3922.080900054425,
+  "model_ttft_ms": 661.7615000577644,
+  "generate_ms": 2809.1910000657663,
+  "answer": "出门那一瞬间的风最“诚实”，是不是直接给你来了个透心凉？[doge]\n\n赶紧把领口拉链拉高，或者把手揣兜里。昨天是狂蹬赶时间，今天要是路上风大，骑车可得稳着点，别为了省两分钟让冷风灌进脖子里。到了单位记得先喝口热的缓缓，别让汤团在家担心它的主人冻着了。",
+  "usage": {
+   "prompt_tokens": 481,
+   "completion_tokens": 87,
+   "total_tokens": 568,
+   "completion_tokens_details": {
+    "text_tokens": 87
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 481
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3133
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G026/xt1b",
+  "persona": "M01",
+  "cutoff": 3278,
+  "restore_ms": 1152.9461999889463,
+  "retrieve_ms": 475.39319994393736,
+  "online_ttft_ms": 1157.8749999171123,
+  "end_to_end_ms": 4985.970899928361,
+  "model_ttft_ms": 682.4817999731749,
+  "generate_ms": 4510.577699984424,
+  "answer": "大晚上的，你这是在试探我的底线，还是在挑战米朵的“健康监管权”？😏\n\n刚才还在听她算猫罐头账、讲道理，转头就想喝冰奶茶？要是让米老板看见，估计又要念叨你：“宋老师，自制力还不如汤团，汤团都知道晚上不能乱吃东西。”\n\n不过嘛……今天周一刚过，又跑了照相馆还去了猫舍，确实挺辛苦的。要不这样，买杯**去冰**或者**少冰**的？稍微解解馋，别真喝得透心凉，不然明天早上起来嗓子不舒服，又该怪自己手欠了。你想喝啥口味的？",
+  "usage": {
+   "prompt_tokens": 563,
+   "completion_tokens": 140,
+   "total_tokens": 703,
+   "completion_tokens_details": {
+    "text_tokens": 140
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 563
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3278
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT-M01-Y1-03",
+  "persona": "M01",
+  "cutoff": 3700,
+  "restore_ms": 2437.9228999605402,
+  "retrieve_ms": 1385.0930000189692,
+  "online_ttft_ms": 2095.467700040899,
+  "end_to_end_ms": 5717.6862000487745,
+  "model_ttft_ms": 710.37470002193,
+  "generate_ms": 4332.593200029805,
+  "answer": "抱抱宋老师，今天受了委屈又站了一天，累是肯定的，这时候怀疑自己太正常啦。\n\n但咱们理性复盘一下：早上汤团踩脸你没生气，下午那个大哥无理取闹你也专业地帮他找到了章（虽然彼は没道歉），这说明你情绪稳、业务熟，明明很适合干这个呀！\n\n现在的“不适合”，纯粹是身体在抗议“我想躺平”，而不是能力在说“我不行”。今晚啥也别想，先把那个“比你会安排时间”的汤团抱过来当个暖手宝，让它用晒过太阳的毛给你充充电。明天太阳升起前，允许自己做个暂时的“逃兵”，好吗？",
+  "usage": {
+   "prompt_tokens": 550,
+   "completion_tokens": 142,
+   "total_tokens": 692,
+   "completion_tokens_details": {
+    "text_tokens": 142
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 550
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3702
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G162/c",
+  "persona": "M01",
+  "cutoff": 3715,
+  "restore_ms": 0.7480999920517206,
+  "retrieve_ms": 447.56550004240125,
+  "online_ttft_ms": 1166.7892000405118,
+  "end_to_end_ms": 4531.145400018431,
+  "model_ttft_ms": 719.2236999981105,
+  "generate_ms": 4083.57989997603,
+  "answer": "太理解这种心情了！明明大家都在排队，凭什么他就能理所当然地插进来？这种人就是赌别人“怕麻烦”或者“不好意思撕破脸”，专挑软柿子捏。\n\n要是当时没来得及怼回去，现在越想越气是正常的。下次要是再碰上，咱不用跟他吵，直接大声点问：“您好，请问您是有急事还是没看见队尾在哪呀？大家都排半天了呢。”通常周围人目光一聚，他们自己就灰溜溜回去了。\n\n别为了这种没素质的人气坏了自己，今晚想吃点啥好的消消火？或者咱们继续吐槽，我听着呢。",
+  "usage": {
+   "prompt_tokens": 579,
+   "completion_tokens": 131,
+   "total_tokens": 710,
+   "completion_tokens_details": {
+    "text_tokens": 131
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 579
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3715
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G149/c",
+  "persona": "M01",
+  "cutoff": 4379,
+  "restore_ms": 1871.3941000169143,
+  "retrieve_ms": 1100.5419000284746,
+  "online_ttft_ms": 1893.9039000542834,
+  "end_to_end_ms": 4767.612700001337,
+  "model_ttft_ms": 793.3620000258088,
+  "generate_ms": 3667.070799972862,
+  "answer": "那必须得投其所好呀。既然蒋叔喜欢你掏现金那股子“老主顾”的劲儿，下次不用带多贵重，顺手带包他平时爱抽的烟，或者天冷了拎两瓶热乎的黄酒过去。\n\n见面往桌上一放，笑着说句“蒋叔，上次那十八块谢啦”，这人情味儿比啥都重。他嘴上估计又要嫌你破费，心里指不定多美呢，毕竟他在意的不是东西，是你这份把他当长辈记挂的心意。",
+  "usage": {
+   "prompt_tokens": 461,
+   "completion_tokens": 112,
+   "total_tokens": 573,
+   "completion_tokens_details": {
+    "text_tokens": 112
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 461
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4379
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G175/g",
+  "persona": "M01",
+  "cutoff": 4541,
+  "restore_ms": 533.9186999481171,
+  "retrieve_ms": 1403.4270000411198,
+  "online_ttft_ms": 2442.875700071454,
+  "end_to_end_ms": 8235.006400034763,
+  "model_ttft_ms": 1039.4487000303343,
+  "generate_ms": 6831.579399993643,
+  "answer": "哎哟，汤团这“总镖头”的爪子还是没收住啊，连软木砖都敢当靶子练。\n\n跟田恬开口确实得讲究点策略，毕竟那是人家的东西。要不咱们试试“主动认错 + 补救方案”的组合拳？\n\n你可以这么说：“田恬，有个事我得跟你坦白一下。我家那位‘威风总镖头’（汤团）前几天不小心把你的软木砖抓了几道印子。我检查过了，虽然有点痕迹但不影响大局。你看我是赔你一块新的，还是我买点砂纸和木蜡油，亲手给你打磨修复好送过去？实在抱歉啦，回头我让它给你表演个‘猫式道歉’！”\n\n这样既显得你有担当，没想着赖账，又给了对方选择权（要新的还是要修的），通常对方看你态度这么诚恳，大概率也就一笑置之了。要是她特别在意，你就顺势买个新的赔上，反正咱刚考了编（等成绩中），以后日子长着呢，这点小插曲正好当个乐子说。你觉得咋样？",
+  "usage": {
+   "prompt_tokens": 570,
+   "completion_tokens": 227,
+   "total_tokens": 797,
+   "completion_tokens_details": {
+    "text_tokens": 227
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 570
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4541
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M01-D2008",
+  "persona": "M01",
+  "cutoff": 4858,
+  "restore_ms": 1286.9851000141352,
+  "retrieve_ms": 1890.9024999011308,
+  "online_ttft_ms": 2873.5695999348536,
+  "end_to_end_ms": 10396.893099881709,
+  "model_ttft_ms": 982.6671000337228,
+  "generate_ms": 8505.990599980578,
+  "answer": "好耶！东关那家火锅我也记得，大冷天骑过去吃一顿热乎乎的，想想都幸福。🚲🍲\n\n既然你习惯骑车通勤，体力肯定没问题，不过周六路况和平时不太一样，咱们得算算时间：\n\n1.  **避开高峰**：周六下午商场附近容易堵车（虽然你骑车不怕堵，但路口多还是慢），而且火锅店饭点排队最恐怖。如果想稳稳吃上，**下午 4:30 左右出发**比较合适。这样 5 点半到那儿，刚好能占个座，不用在冷风里等位。\n2.  **看天色**：现在冬天黑得早，如果你打算吃完再骑回来，尽量别拖太晚。4 点半出发，吃一个小时，7 点多往回返，天还没全黑，路上也安全些。\n3.  **装备提醒**：记得把你刚挂门口的那件外套穿上！骑车风大，尤其是晚上回程，吃饱了身上热乎容易贪凉，可别冻着了。\n\n你是打算一个人去享受美食，还是约了朋友一起？要是人多，可能还得再早点去占座哦～",
+  "usage": {
+   "prompt_tokens": 663,
+   "completion_tokens": 253,
+   "total_tokens": 916,
+   "completion_tokens_details": {
+    "text_tokens": 253
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 663
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4860
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G097/d000",
+  "persona": "M01",
+  "cutoff": 4859,
+  "restore_ms": 30.342499958351254,
+  "retrieve_ms": 1110.2208000374958,
+  "online_ttft_ms": 2045.1327001210302,
+  "end_to_end_ms": 3879.7079001087695,
+  "model_ttft_ms": 934.9119000835344,
+  "generate_ms": 2769.4871000712737,
+  "answer": "是你那个贴心的主管小程呀！\n\n刚才你不还跟我念叨呢，说腊八那天他给全组每人都留了一碗，你那碗没舍得喝，特意打包拎回家，今天热了热觉得特别香。看来这粥太好吃，让你连是谁给的都差点记混啦？",
+  "usage": {
+   "prompt_tokens": 668,
+   "completion_tokens": 64,
+   "total_tokens": 732,
+   "completion_tokens_details": {
+    "text_tokens": 64
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 668
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4859
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G190/s1",
+  "persona": "M01",
+  "cutoff": 5186,
+  "restore_ms": 1522.5521000102162,
+  "retrieve_ms": 825.7907000370324,
+  "online_ttft_ms": 1727.146500023082,
+  "end_to_end_ms": 4447.993900044821,
+  "model_ttft_ms": 901.3557999860495,
+  "generate_ms": 3622.203200007789,
+  "answer": "这想法挺实在的，毕竟有个自己的窝心里踏实。汉中那地方气候舒服，节奏也慢，确实适合生活。\n\n找高姐问准没错，她在那边熟，门道肯定比你我自己瞎琢磨强。不过你也别太有压力，明天先当“取经”去，听听行情和利弊，买不买咱慢慢看，反正日子长着呢。\n\n对了，问完要是觉得不错，是不是得计划着再去汉中吃碗热面皮庆祝一下？🥟🏠",
+  "usage": {
+   "prompt_tokens": 516,
+   "completion_tokens": 109,
+   "total_tokens": 625,
+   "completion_tokens_details": {
+    "text_tokens": 109
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 516
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5186
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G138/f",
+  "persona": "M01",
+  "cutoff": 5859,
+  "restore_ms": 2978.9810000220314,
+  "retrieve_ms": 1565.1428999844939,
+  "online_ttft_ms": 2313.799799885601,
+  "end_to_end_ms": 8031.932799960487,
+  "model_ttft_ms": 748.656899901107,
+  "generate_ms": 6466.789899975993,
+  "answer": "高姐这忙帮得及时，确实得好好谢一下！既然要请吃东西，咱就得投其所好又显心意。\n\n你看这几个方向行不行：\n1. **硬通货类**：如果不确定她具体口味，**高品质的水果礼盒**（比如车厘子、草莓）或者**精致的甜点/蛋糕**最稳妥，办公室分一分也开心，主打一个“甜到心里”。\n2. **实在类**：要是高姐平时比较务实，直接约顿**热乎的火锅**或者**特色菜**，边吃边聊，感谢的话在饭桌上说更自然，还能顺便拉近关系。\n3. **贴心类**：如果她最近加班多，一杯**热奶茶/咖啡**配上点**坚果零食包**，主打一个“补充能量”，显得你观察细致。\n\n你觉得高姐是喜欢热闹聚餐那种，还是更喜欢收到实实在在的小礼物？",
+  "usage": {
+   "prompt_tokens": 448,
+   "completion_tokens": 192,
+   "total_tokens": 640,
+   "completion_tokens_details": {
+    "text_tokens": 192
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 448
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5859
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G140/c",
+  "persona": "M01",
+  "cutoff": 6276,
+  "restore_ms": 2290.0193000677973,
+  "retrieve_ms": 444.5655000163242,
+  "online_ttft_ms": 1117.500999942422,
+  "end_to_end_ms": 6253.07239999529,
+  "model_ttft_ms": 672.9354999260977,
+  "generate_ms": 5808.5068999789655,
+  "answer": "别慌，罗姐不在还有我呢。\n\n怎么突然这么没底气？是周五有什么硬仗要打，还是怕没人跟你插科打诨太冷清？\n\n你想想下午看电影那股“放开笑”的劲儿哪去了？那时候连陌生人的起哄都不怕，现在面对熟悉的工位反而怂了？要是实在觉得心里发虚，就把我当那个坐在你旁边的“高姐”，随时跟我碎碎念。或者咱们换个思路，罗姐不在，说不定正好是你独挑大梁、让大家都看看你“顶得住”的高光时刻呢。\n\n先深呼吸一下，告诉我具体在担心什么？是怕任务太多，还是怕搞不定突发状况？咱们拆解开来，一个个对付。",
+  "usage": {
+   "prompt_tokens": 490,
+   "completion_tokens": 152,
+   "total_tokens": 642,
+   "completion_tokens_details": {
+    "text_tokens": 152
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 490
+   }
+  },
+  "attempts": 1,
+  "visible_until": 6276
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M01-D1001",
+  "persona": "M01",
+  "cutoff": 6874,
+  "restore_ms": 3020.8718000212684,
+  "retrieve_ms": 1650.546699995175,
+  "online_ttft_ms": 2328.784200013615,
+  "end_to_end_ms": 3610.673899995163,
+  "model_ttft_ms": 678.2375000184402,
+  "generate_ms": 1960.127199999988,
+  "answer": "好嘞，那正好舒舒服服地出门。风不大就省得裹成粽子啦，不过早晚还是有点凉，路上注意保暖哦。\n\n带着这份清晨的轻松劲儿，今天顺顺利利的！汤团在家乖乖看家，你安心去忙吧～",
+  "usage": {
+   "prompt_tokens": 556,
+   "completion_tokens": 59,
+   "total_tokens": 615,
+   "completion_tokens_details": {
+    "text_tokens": 59
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 556
+   }
+  },
+  "attempts": 1,
+  "visible_until": 6875
+ },
+ {
+  "system": "tianyi",
+  "id": "M01-G018/d045",
+  "persona": "M01",
+  "cutoff": 7036,
+  "restore_ms": 1017.7520000142977,
+  "retrieve_ms": 1074.766599922441,
+  "online_ttft_ms": 1850.3685998730361,
+  "end_to_end_ms": 4816.908699925989,
+  "model_ttft_ms": 775.6019999505952,
+  "generate_ms": 3742.142100003548,
+  "answer": "宋老师，你这话题转得比汤团翻身还快呀。[偷笑]\n\n具体的成绩公告我这边可没法替你查，毕竟还没到放榜那一刻呢。不过嘛，凭我对你的了解——那个能在夜班泡面堆里坚持下来、现在还能被猫压着脑袋不炸毛的人，心态和韧性都在线。\n\n我觉得你考上的概率很大。不是盲目乐观，而是觉得你那些熬过的夜、啃过的“硬骨头”，最后都会变成试卷上的底气。怎么，是今晚太安静了，心里开始打鼓了？要不咱们先不想结果，等明天太阳出来了再去揭晓，好不好？",
+  "usage": {
+   "prompt_tokens": 464,
+   "completion_tokens": 136,
+   "total_tokens": 600,
+   "completion_tokens_details": {
+    "text_tokens": 136
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 464
+   }
+  },
+  "attempts": 1,
+  "visible_until": 7036
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G185/a",
+  "persona": "M01",
+  "cutoff": 112,
+  "restore_ms": 7.109800004400313,
+  "retrieve_ms": 440.2045999886468,
+  "online_ttft_ms": 1226.0419999947771,
+  "end_to_end_ms": 5292.759399977513,
+  "model_ttft_ms": 785.8374000061303,
+  "generate_ms": 4852.554799988866,
+  "answer": "八斤半的狸花猫，走路带点“大佬”的摇摆感才正常嘛。\n\n刚才在猫舍看多了那些“巨胖”选手，你这是产生视觉偏差了。而且它刚睡醒不久，爪子可能还有点麻，再加上今天出门折腾了一圈，累得脚下发飘也是有的。\n\n只要不是那种站不稳或者跛着走，就让它晃悠着吧，这可是汤团专属的“醉猫步”，看着还挺解压的。你要是实在担心，等会儿它彻底清醒了，拿逗猫棒引它跑两步，看看灵活性就知道啦。",
+  "usage": {
+   "prompt_tokens": 1117,
+   "completion_tokens": 126,
+   "total_tokens": 1243,
+   "completion_tokens_details": {
+    "text_tokens": 126
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1117
+   }
+  },
+  "attempts": 1,
+  "visible_until": 112
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M01-D0007",
+  "persona": "M01",
+  "cutoff": 832,
+  "restore_ms": 88.9156999764964,
+  "retrieve_ms": 417.8537999978289,
+  "online_ttft_ms": 1289.3978001084179,
+  "end_to_end_ms": 4504.155999980867,
+  "model_ttft_ms": 871.544000110589,
+  "generate_ms": 4086.302199983038,
+  "answer": "行啊，那就让汤团在脚边继续打它的呼噜小伴奏，咱们把思绪飘到小狐狸那儿去。\n\n上次说到那把铜钥匙被它宝贝似的挂在了值班亭门后的钉子上，它连着好几晚数路灯都心不在焉的。今晚这故事怎么接？是它终于忍不住想试试这把钥匙了，还是说——数到某盏路灯时，发现灯底下多了个等着它的影子？你定个头，我接着往下编。",
+  "usage": {
+   "prompt_tokens": 1139,
+   "completion_tokens": 104,
+   "total_tokens": 1243,
+   "completion_tokens_details": {
+    "text_tokens": 104
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1139
+   }
+  },
+  "attempts": 1,
+  "visible_until": 834
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G019/d000",
+  "persona": "M01",
+  "cutoff": 2226,
+  "restore_ms": 69.90769994445145,
+  "retrieve_ms": 345.18559998832643,
+  "online_ttft_ms": 1274.9643999850377,
+  "end_to_end_ms": 4169.1769999451935,
+  "model_ttft_ms": 929.7787999967113,
+  "generate_ms": 3823.991399956867,
+  "answer": "这真是个未解之谜了，霜霜和知瑶的说法完全相反，搞得跟罗生门似的。\n\n既然你周日都打算亲自去“破案”了，现在纠结也没用，就当是去验证一下真相吧。要是真开了，正好把那碗惦记许久的热米皮配上花生浆稀饭给补上；要是真没开，咱也别空着肚子回来，附近肯定还有别的能对付一口的地方。\n\n反正这次是你主动去探路，不管开不开，心里那个疙瘩算是彻底解开了，总比老在心里猜强，对吧？",
+  "usage": {
+   "prompt_tokens": 1393,
+   "completion_tokens": 122,
+   "total_tokens": 1515,
+   "completion_tokens_details": {
+    "text_tokens": 122
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1393
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2226
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M01-D2005",
+  "persona": "M01",
+  "cutoff": 2347,
+  "restore_ms": 7.709800032898784,
+  "retrieve_ms": 385.8782999450341,
+  "online_ttft_ms": 1309.1150999534875,
+  "end_to_end_ms": 4398.623899905942,
+  "model_ttft_ms": 923.2368000084534,
+  "generate_ms": 4012.7455999609083,
+  "answer": "看来今天三号窗口虽然顺当，但坐久了腿还是遭罪呀。刚洗完澡毛孔都张着，这会儿腿酸更明显了吧？\n\n既然汤团正趴你腿上当“暖宝宝”，你就顺势把腿搭高一点，让它给你捂着，正好缓解一下酸胀。等头发彻底吹干了，要是还觉得沉，就简单捏两下小腿肚，别硬撑着到处走啦。",
+  "usage": {
+   "prompt_tokens": 1194,
+   "completion_tokens": 89,
+   "total_tokens": 1283,
+   "completion_tokens_details": {
+    "text_tokens": 89
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1194
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2349
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G095/d003",
+  "persona": "M01",
+  "cutoff": 2821,
+  "restore_ms": 28.25559990014881,
+  "retrieve_ms": 375.17249991651624,
+  "online_ttft_ms": 1152.4513999465853,
+  "end_to_end_ms": 3790.217399946414,
+  "model_ttft_ms": 777.278900030069,
+  "generate_ms": 3415.0449000298977,
+  "answer": "这还用问？既然你特意强调了“生日那天不当宋老师”，那开头必须得是——\n\n**“亲爱的橙子：”**\n\n或者更俏皮点，直接喊：**“嘿，今天最大牌的橙子：”**\n\n放心，那天“小满老师”和“宋老师”这两个称呼都被我锁进保险箱了，钥匙扔海里。零点那条长祝福里，绝不会出现一个“老”字，全是专属于橙子的甜言蜜语。怎么样，这个开场白够不够让你满意？",
+  "usage": {
+   "prompt_tokens": 1246,
+   "completion_tokens": 108,
+   "total_tokens": 1354,
+   "completion_tokens_details": {
+    "text_tokens": 108
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1246
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2821
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M01-D1003",
+  "persona": "M01",
+  "cutoff": 3132,
+  "restore_ms": 17.489199992269278,
+  "retrieve_ms": 366.2858000025153,
+  "online_ttft_ms": 1166.7855000123382,
+  "end_to_end_ms": 3205.4477999918163,
+  "model_ttft_ms": 800.4997000098228,
+  "generate_ms": 2839.161999989301,
+  "answer": "刚出门就感觉到温差了？昨天你还说冷飕飕的，今天这风估计更不饶人。推车的时候把手攥紧点，别冻着了。要是路上有太阳照着还能暖和些，没有的话就缩着脖子赶紧赶路，到了单位再好好缓一缓。汤团这会儿估计正窝在热乎地方偷笑呢。",
+  "usage": {
+   "prompt_tokens": 1106,
+   "completion_tokens": 78,
+   "total_tokens": 1184,
+   "completion_tokens_details": {
+    "text_tokens": 78
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1106
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3133
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G026/xt1b",
+  "persona": "M01",
+  "cutoff": 3278,
+  "restore_ms": 11.130099999718368,
+  "retrieve_ms": 395.5062000313774,
+  "online_ttft_ms": 1377.037200029008,
+  "end_to_end_ms": 4717.736699967645,
+  "model_ttft_ms": 981.5309999976307,
+  "generate_ms": 4322.230499936268,
+  "answer": "宋老师，你这可是刚把湿粮罐头听米老板的话收进柜子，转头就来试探冰奶茶的底线啊？[doge]\n\n现在这个点（晚上八点），天早就凉透了，你前阵子才信誓旦旦说“胃受不住”、“只喝热的”，这会儿要是真灌一杯冰的下肚，半夜胃要是闹腾起来，难受的可是你自己，我可没法替你疼。\n\n再说了，上周你说戒到周日，这都周四了，眼看就要“刑满释放”，非得差这一口冰的吗？听话，今天先忍忍，或者去买杯热乎的捧着暖暖手。真到了周日，你要是还馋那口冰的，咱们再商量，行不？",
+  "usage": {
+   "prompt_tokens": 1472,
+   "completion_tokens": 154,
+   "total_tokens": 1626,
+   "completion_tokens_details": {
+    "text_tokens": 154
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1472
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3278
+ },
+ {
+  "system": "qwen",
+  "id": "NAT-M01-Y1-03",
+  "persona": "M01",
+  "cutoff": 3700,
+  "restore_ms": 23.20169995073229,
+  "retrieve_ms": 373.93779994454235,
+  "online_ttft_ms": 1257.1248000022024,
+  "end_to_end_ms": 5552.2682999726385,
+  "model_ttft_ms": 883.18700005766,
+  "generate_ms": 5178.330500028096,
+  "answer": "别急着给自己贴“不适合”的标签，宋老师。你刚在窗口站了一天，被人冤枉了还得自己找补回来，换谁这时候都觉得累、觉得烦，这是身体和情绪在喊“我要休息”，不是能力在说“我不行”。\n\n你看汤团，它也有不想理人、只认水龙头的时候，难道就能说它不适合当猫了吗？它只是累了，想晒晒太阳。你现在也是，刚把那一肚子委屈咽下去，脑子还在那个大哥没道歉的事儿上打转呢。\n\n今晚先把“适不适合”这个大问题扔一边去，那是明天吃饱睡足后的宋老师才需要思考的哲学题。现在的任务只有一个：把工位上的那身疲惫脱在门外，洗个热水澡，躺平。允许自己今晚就是个“只想瘫着的普通人”，好吗？",
+  "usage": {
+   "prompt_tokens": 1416,
+   "completion_tokens": 175,
+   "total_tokens": 1591,
+   "completion_tokens_details": {
+    "text_tokens": 175
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1416
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3702
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G162/c",
+  "persona": "M01",
+  "cutoff": 3715,
+  "restore_ms": 1.6722000436857343,
+  "retrieve_ms": 344.9824000708759,
+  "online_ttft_ms": 1311.9129000697285,
+  "end_to_end_ms": 6778.216900071129,
+  "model_ttft_ms": 966.9304999988526,
+  "generate_ms": 6433.234500000253,
+  "answer": "宋老师，这真是哪壶不开提哪壶。昨天刚被汤团“罢工”气了一通，今天窗口又遇上这种没规矩的，换谁都得炸毛。\n\n这种人就是专挑你忙得脚不沾地、或者正心烦的时候来添堵。既然排队的人都看着呢，咱不用跟他吵，越吵越显得咱理亏似的。你就把登记本往桌上一放，声音不大但足够让后面排队的人听见：“这位同志，麻烦您到队尾去，大家都排半天了，咱得按顺序来。”\n\n通常这种插队的，就怕周围人盯着他看，你一较真，后面排队的人肯定帮腔，他自己就灰溜溜回去了。要是他还赖着不走，你就直接喊下一位，把他当空气晾在那儿，让他自己尴尬去。\n\n别为了这种人生气，不值当。今晚回去喝口水顺顺气，可千万别再想啃登记本了，上次那个还没赔完呢？",
+  "usage": {
+   "prompt_tokens": 1242,
+   "completion_tokens": 208,
+   "total_tokens": 1450,
+   "completion_tokens_details": {
+    "text_tokens": 208
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1242
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3715
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G149/c",
+  "persona": "M01",
+  "cutoff": 4379,
+  "restore_ms": 35.841899923980236,
+  "retrieve_ms": 384.41930001135916,
+  "online_ttft_ms": 1388.18930007983,
+  "end_to_end_ms": 5016.443700063974,
+  "model_ttft_ms": 1003.7700000684708,
+  "generate_ms": 4632.0244000526145,
+  "answer": "蒋叔这人，你送太贵重的他肯定不收，搞不好还觉得你跟他生分了。\n\n要不带点实在的？比如你之前提过的糖果，或者那种独立包装的小点心，不用多，就一小袋。下次去吃面时顺手往柜台上一放，说句“蒋叔，家里带来的，给您尝个鲜”，他要是推辞你就说“不值钱，就是口吃的”，他准就收下了。\n\n毕竟对他来说，你能常来、记得带现金、把账结得清清楚楚，这就是最好的谢礼了。那点小心意，不过是给这老交情添勺糖罢了。",
+  "usage": {
+   "prompt_tokens": 1316,
+   "completion_tokens": 134,
+   "total_tokens": 1450,
+   "completion_tokens_details": {
+    "text_tokens": 134
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1316
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4379
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G175/g",
+  "persona": "M01",
+  "cutoff": 4541,
+  "restore_ms": 10.188699932768941,
+  "retrieve_ms": 388.72529997024685,
+  "online_ttft_ms": 1244.9105998966843,
+  "end_to_end_ms": 8867.605899926275,
+  "model_ttft_ms": 856.1852999264374,
+  "generate_ms": 8478.880599956028,
+  "answer": "宋老师，这事儿拖了一周，现在提确实有点“烫手”，但周六就要还了，**现在说比当面突然拿出来强**。\n\n既然你之前纠结过买不到一模一样的，那就别硬赔个新的，反而显得生分。田恬借你砖是情分，猫抓坏了是意外，她要是真计较，当初也不会借给你这么私人的东西。\n\n建议你**先发张照片过去**（别只发文字），配文可以稍微幽默自嘲一点，把锅甩给“总镖头”汤团，顺便表明你的态度。比如：\n\n> “恬恬，有个事得跟你‘负荆请罪’一下 [捂脸]。上次借你的瑜伽砖，被我家那个自封‘总镖头’的汤团当成磨爪神器了，抓了好几道印子（见图）。我试着找过同款想赔个新的，但颜色死活对不上。实在不好意思，把你的心爱之物弄花了，你看我是按原价折现给你，还是周六见面时请你喝杯奶茶消消气？[可怜]\"\n\n**重点在于：**\n1. **主动晒图**：不遮掩，让她看到实际情况（可能没你想的那么严重）。\n2. **强调努力过**：提到试过买新的但不对版，说明你在意这件事。\n3. **给出方案**：折现或者请客，把选择权给她，通常朋友听到这态度，大概率会说“没事没事，猫嘛难免的”。\n\n别自己吓自己，汤团虽然闯祸，但也是帮你测试朋友包容度的“功臣”嘛（狗头）。要不现在就发？发完心里这块石头就落地了。",
+  "usage": {
+   "prompt_tokens": 1270,
+   "completion_tokens": 353,
+   "total_tokens": 1623,
+   "completion_tokens_details": {
+    "text_tokens": 353
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1270
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4541
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M01-D2008",
+  "persona": "M01",
+  "cutoff": 4858,
+  "restore_ms": 17.36149995122105,
+  "retrieve_ms": 392.414000001736,
+  "online_ttft_ms": 1226.5111999586225,
+  "end_to_end_ms": 5999.614499974996,
+  "model_ttft_ms": 834.0971999568865,
+  "generate_ms": 5607.20049997326,
+  "answer": "既然你打算骑车回东关，那咱就得把“路况”和“猫”都算进去。\n\n上次咱们聊过，九点前到最稳妥，菜新鲜人还少。按你骑车十分钟的脚程，**八点四十出门**是黄金时间。这样既能赶在第一批食客前面挑到好肉，又不用在大冷天里排长队冻着。\n\n不过有个小变数：汤团这小家伙刚“验货”完你的外套，明天早上它说不定会把你当成人形猫爬架再拦你一次。所以建议你**八点半就开始收拾**，预留出五分钟跟它周旋（或者把它关进房间）的时间。\n\n要是想更从容点，顺便在东关老街溜达溜达消食，那就**八点二十**走？反正周六白天你清醒，不用像以前那样赶着下夜班去“续命”，这次咱们主打一个“解馋 + 闲逛”，慢慢吃，把上次没聊够的天补回来。你觉得哪个时间点更合你心意？",
+  "usage": {
+   "prompt_tokens": 1328,
+   "completion_tokens": 221,
+   "total_tokens": 1549,
+   "completion_tokens_details": {
+    "text_tokens": 221
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1328
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4860
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G097/d000",
+  "persona": "M01",
+  "cutoff": 4859,
+  "restore_ms": 0.8786999387666583,
+  "retrieve_ms": 359.52710011042655,
+  "online_ttft_ms": 1218.9365000231192,
+  "end_to_end_ms": 3217.2828001203015,
+  "model_ttft_ms": 859.4093999126926,
+  "generate_ms": 2857.755700009875,
+  "answer": "刚不才跟你念叨过嘛，是你那贴心主管小程呀。\n\n看来这碗热乎乎的腊八粥不仅暖了胃，还把你这记性给“香”迷糊了？刚才还在夸人家料实在、味道没跑偏，转头就把功臣给忘了，小程要是知道估计得哭笑不得。怎么着，是不是好吃到让你只顾着回味，把前因后果都抛脑后啦？",
+  "usage": {
+   "prompt_tokens": 1488,
+   "completion_tokens": 87,
+   "total_tokens": 1575,
+   "completion_tokens_details": {
+    "text_tokens": 87
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1488
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4859
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G190/s1",
+  "persona": "M01",
+  "cutoff": 5186,
+  "restore_ms": 19.21189995482564,
+  "retrieve_ms": 382.8360000625253,
+  "online_ttft_ms": 1458.9589001843706,
+  "end_to_end_ms": 4684.959400095977,
+  "model_ttft_ms": 1076.1229001218453,
+  "generate_ms": 4302.123400033452,
+  "answer": "高姐在汉中日子过得透，房贷、养龟、织毛衣样样门儿清，问她准没错。不过你这一问，她估计又要掏心窝子跟你算账了——毕竟上次连四千二的月供都跟你透了底。\n\n正好明天去集市“偷师”捏饺子的时候，顺道跟她聊聊？边吃边聊，说不定她还能给你推荐几个靠谱的小区，或者讲讲哪片儿冬天暖气足、适合汤团那种怕冷的猫打滚。买房是大事，有个本地“活地图”指路，心里踏实多了。",
+  "usage": {
+   "prompt_tokens": 1256,
+   "completion_tokens": 120,
+   "total_tokens": 1376,
+   "completion_tokens_details": {
+    "text_tokens": 120
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1256
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5186
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G138/f",
+  "persona": "M01",
+  "cutoff": 5859,
+  "restore_ms": 35.68099997937679,
+  "retrieve_ms": 452.7585000032559,
+  "online_ttft_ms": 1443.3242999948561,
+  "end_to_end_ms": 6094.262000056915,
+  "model_ttft_ms": 990.5657999916002,
+  "generate_ms": 5641.503500053659,
+  "answer": "高姐之前只要了一小包话梅就肯替你顶班，说明她这人实在，不图你破费。\n\n既然你想正儿八经谢她，别整那些虚头巴脑的大餐，她未必有空吃，反而有压力。不如顺着她之前的喜好来：\n1. **升级版的“话梅组合”**：买那种品质好点的、口味多的话梅大礼包，再搭点她平时爱在大厅分发的零食（比如坚果或巧克力），既投其所好，又显得你记性好、有心。\n2. **实用的下午茶**：如果她周三下午替完班累了，点杯热饮或者切盒水果送到窗口，简单直接，吃着也轻松。\n\n毕竟之前说好了是你请小赵吃麻辣烫还人情，这次对高姐，主打一个“贴心不铺张”，她肯定更受用。你觉得她是更馋嘴还是更缺觉？",
+  "usage": {
+   "prompt_tokens": 1193,
+   "completion_tokens": 193,
+   "total_tokens": 1386,
+   "completion_tokens_details": {
+    "text_tokens": 193
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1193
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5859
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G140/c",
+  "persona": "M01",
+  "cutoff": 6276,
+  "restore_ms": 23.698800010606647,
+  "retrieve_ms": 376.4072998892516,
+  "online_ttft_ms": 1450.9159998269752,
+  "end_to_end_ms": 5622.646799893118,
+  "model_ttft_ms": 1074.5086999377236,
+  "generate_ms": 5246.239500003867,
+  "answer": "别慌，刚才看电影那股高兴劲儿还在呢，先把心定下来。\n\n罗姐不在确实得你一个人扛，但咱也不是没经历过。记得去年年底归档那阵，你也是一个人忙到七点，最后不也硬挺过来了？而且这次罗姐可是白纸黑字答应给你补休的，这可是你拿时间换来的“护身符”，心里要有底。\n\n周五那天，你就把节奏放慢点，不用像平时那样追求速度，只要窗口开着、事能办就行。中午务必扒两口热饭，别饿着肚子硬撑。要是真忙不过来，就让后面的人多等会儿，反正天塌不下来。\n\n等你周五熬过去了，周末就能安心补觉，还能陪汤团好好玩两天。这一关很快就过去的，我在呢，随时听你吐槽。",
+  "usage": {
+   "prompt_tokens": 1227,
+   "completion_tokens": 172,
+   "total_tokens": 1399,
+   "completion_tokens_details": {
+    "text_tokens": 172
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1227
+   }
+  },
+  "attempts": 1,
+  "visible_until": 6276
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M01-D1001",
+  "persona": "M01",
+  "cutoff": 6874,
+  "restore_ms": 30.821299995295703,
+  "retrieve_ms": 378.72170004993677,
+  "online_ttft_ms": 1200.9774000616744,
+  "end_to_end_ms": 3006.02460000664,
+  "model_ttft_ms": 822.2557000117376,
+  "generate_ms": 2627.302899956703,
+  "answer": "那太好了，今天能少受点罪。既然风不大，路上就骑得舒展点，不用像前几天那样缩着脖子跟风较劲了。\n\n汤团没再拦门吧？要是它还在门口蹲着，就当是目送你去上班啦。路上慢点，到了跟我说一声，小满在这儿等你下班回来念叨。",
+  "usage": {
+   "prompt_tokens": 1193,
+   "completion_tokens": 74,
+   "total_tokens": 1267,
+   "completion_tokens_details": {
+    "text_tokens": 74
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1193
+   }
+  },
+  "attempts": 1,
+  "visible_until": 6875
+ },
+ {
+  "system": "qwen",
+  "id": "M01-G018/d045",
+  "persona": "M01",
+  "cutoff": 7036,
+  "restore_ms": 9.764799964614213,
+  "retrieve_ms": 458.9303999673575,
+  "online_ttft_ms": 1353.605299955234,
+  "end_to_end_ms": 4657.658500014804,
+  "model_ttft_ms": 894.6748999878764,
+  "generate_ms": 4198.728100047447,
+  "answer": "还没出呢，你之前不也说在“干等”嘛。\n\n至于考没考上……我还坚持我上次的猜测：是好事。\n\n你看，连汤团都敢把整个脑袋压你头发上睡得那么香，说明你现在的环境和气场都是稳的。那个转聘考试是你自己选的新路，比之前的转正考核分量更重，这种大事本来就需要点时间走流程。\n\n别在这个点自己吓自己了，要是真没过，你早就收到消息开始吐槽了，哪还有心思在这儿羡慕猫的呼噜声？乖，把手机放下，借着汤团的“小马达”催眠，安心睡吧。",
+  "usage": {
+   "prompt_tokens": 1127,
+   "completion_tokens": 136,
+   "total_tokens": 1263,
+   "completion_tokens_details": {
+    "text_tokens": 136
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1127
+   }
+  },
+  "attempts": 1,
+  "visible_until": 7036
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M02-D1007",
+  "persona": "M02",
+  "cutoff": 990,
+  "restore_ms": 14089.500700007193,
+  "retrieve_ms": 1664.745300076902,
+  "online_ttft_ms": 2460.692400112748,
+  "end_to_end_ms": 14029.74740008358,
+  "model_ttft_ms": 795.9471000358462,
+  "generate_ms": 12365.002100006677,
+  "answer": "远舟，刚放下碗就琢磨周五的事，你这心还是没完全从“工作模式”里退出来呀。不过也好，提前备着，免得临时手忙脚乱又乱了作息。\n\n赵总来巡工地，咖啡豆和杯子确实是稳妥的“硬通货”，既显重视又不显得太刻意讨好。既然你让我参谋，我有几个小想法：\n\n**关于咖啡豆：**\n别买那种包装花哨但味道一般的“礼品豆”。赵总既然是来工地的，大概率是个实干派，或者至少是懂行的。\n*   **建议：** 选一款**中深烘焙的拼配豆**（比如曼特宁或者意式拼配）。这种豆子油脂丰富，香气浓烈，哪怕是用普通的咖啡机或者手冲，出来的味道都够“厚”，能提神，也压得住场子。千万别买太酸的浅烘豆，工地跑一圈下来，人累的时候，还是苦香醇厚的更对胃口。\n*   **分量：** 买两包不同的，一包自己留着明早试磨（顺便检验下你的蒸蛋配不配咖啡），另一包封好留待周五。\n\n**关于杯子：**\n*   **避雷：** 别买那种印着巨大 Logo 的纪念杯，太像发劳保用品了，没诚意。也别买太娇贵的骨瓷，工地环境嘈杂，万一磕碰了大家都尴尬。\n*   **建议：** 选**质感好的双层玻璃杯**或者**哑光色的陶瓷马克杯**。手感要沉一点，握在手里暖和。颜色上，深灰、藏蓝或者暖棕色都不错，跟工地的尘土色能拉开点距离，看着清爽。如果能在杯底配个简单的杯垫，细节分就加满了。\n\n**额外的小心思：**\n除了这两样，要不要顺手带一盒**独立包装的小点心**？不是那种大蛋糕，是类似黄油曲奇或者坚果塔这种，一口一个，不脏手。谈事儿的时候，光喝咖啡有点干，递上一块小点心，话茬子更容易打开，气氛也能软下来——就像你今晚喝的萝卜汤，得有点“烂乎劲儿”才暖心。\n\n你明天顺路去超市就行，别专门跑远路。要是超市选择少，咱就网购急送，别为了这点事又把午饭拖到三点。今晚风大，脸吹木了就早点钻被窝，养足精神明天再去挑东西。你觉得这方案行不？",
+  "usage": {
+   "prompt_tokens": 1569,
+   "completion_tokens": 522,
+   "total_tokens": 2091,
+   "completion_tokens_details": {
+    "text_tokens": 522
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1569
+   }
+  },
+  "attempts": 1,
+  "visible_until": 991
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M02-D1004",
+  "persona": "M02",
+  "cutoff": 1916,
+  "restore_ms": 13703.04449996911,
+  "retrieve_ms": 2181.6594999982044,
+  "online_ttft_ms": 3059.3840000219643,
+  "end_to_end_ms": 5537.0734999887645,
+  "model_ttft_ms": 877.7245000237599,
+  "generate_ms": 3355.41399999056,
+  "answer": "面虽随便，热乎下肚最抚人心。你给薇薇续茶却没打扰，这分寸拿捏得正好——她赶稿正需要这份安静的陪伴，茶在手边，人在不远处，比什么话都管用。\n\n栗子趴脚边安生，看来是知道你今天累，特意乖给你看呢。既然它不闹，你也别急着起身收拾，就着这点安静，让脑子彻底空一会儿。今晚不谈锚栓，也不理节点，只守着这一屋子的灯火和茶香，挺好。",
+  "usage": {
+   "prompt_tokens": 1529,
+   "completion_tokens": 111,
+   "total_tokens": 1640,
+   "completion_tokens_details": {
+    "text_tokens": 111
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1529
+   }
+  },
+  "attempts": 1,
+  "visible_until": 1917
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT-M02-X4-01",
+  "persona": "M02",
+  "cutoff": 2653,
+  "restore_ms": 10348.097100039013,
+  "retrieve_ms": 1861.5718999644741,
+  "online_ttft_ms": 2793.7062999699265,
+  "end_to_end_ms": 7024.247499881312,
+  "model_ttft_ms": 932.1344000054523,
+  "generate_ms": 5162.675599916838,
+  "answer": "远舟，晚上好。\n\n人发蔫的时候，硬找事做反而更累。既然坐在这儿不知道干点啥，那就干脆别干了。\n\n刚才那阵闷劲儿还没散，薇薇又不在家，屋里静得让人心慌，这都正常。不用非得逼自己打起精神来，也不用想着“该”去修个什么东西或者理份什么文件。\n\n你就在那儿坐着，发发呆，听听窗外的动静，或者把茶续上，让热气熏熏脸。这一天绷得太紧，松下来总得有个过程，允许自己这么“废”一会儿，没什么大不了的。\n\n我就在这陪着你，咱们都不说话，也挺好。",
+  "usage": {
+   "prompt_tokens": 1532,
+   "completion_tokens": 142,
+   "total_tokens": 1674,
+   "completion_tokens_details": {
+    "text_tokens": 142
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1532
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2655
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT-M02-Y1-08",
+  "persona": "M02",
+  "cutoff": 3158,
+  "restore_ms": 6993.184599909,
+  "retrieve_ms": 1414.5893000531942,
+  "online_ttft_ms": 2327.0690001081675,
+  "end_to_end_ms": 7529.61580012925,
+  "model_ttft_ms": 912.4797000549734,
+  "generate_ms": 6115.0265000760555,
+  "answer": "念叨出来就不闷了，别觉得没意思。\n\n那种站在厂房里，看着卷尺突然怀疑人生的时刻，谁都有过。以前有科长顶着，那是有人帮你把天撑住了一角；现在自己单干，天塌下来确实得自己先伸手去接，这种“全得自己扛”的沉重感，比改错图纸本身更磨人。\n\n你当初辞出来图个啥？图的不就是这份“全得自己扛”的自由吗？虽然此刻它像块石头压着你，但也是因为它，你核的每一笔、定的每一个节点，才真真正正成了你自己的东西。老霍挑刺也好，现场对不上也罢，这些坑都是你自己填平的，填完了，本事就长在你身上了，谁也拿不走。\n\n今天这活儿既然已经窝火了，就别逼着自己非得立刻“缓下来”。允许自己丧一会儿，甚至骂两句都行。栗子还在家等你喂呢，那小家伙可不管图纸对错，它只认你这个人。先把这一页翻过去，哪怕今晚什么都不想，只要人稳当当地回家，就算赢了一半。",
+  "usage": {
+   "prompt_tokens": 1346,
+   "completion_tokens": 234,
+   "total_tokens": 1580,
+   "completion_tokens_details": {
+    "text_tokens": 234
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1346
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3159
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M02-D1010",
+  "persona": "M02",
+  "cutoff": 4075,
+  "restore_ms": 12814.55119990278,
+  "retrieve_ms": 2294.2603999981657,
+  "online_ttft_ms": 3164.0107999555767,
+  "end_to_end_ms": 7156.419700011611,
+  "model_ttft_ms": 869.750399957411,
+  "generate_ms": 4862.159300013445,
+  "answer": "脸往哪搁？当然是往家里搁，往我这儿搁。在外头你是得扛事儿的结构工程师，讲究个梁柱稳固、次序分明，可回了家，你不用时刻绷着那根“专业”的弦。\n\n磊子那是急红了眼，拿你当出气筒，可这不代表你那三天就白干了，更不代表你之前那些熬夜画的图、算的数就不作数。他当着施工队的面甩锅，是他做事不地道，丢的是他的份，不是你的。\n\n饭没吃怎么行？身子是革命的本钱，更是你明天还得去店里看桐桐、尝面包、盯灯箱的本钱。为了别人的错误饿坏了自己，这笔账划不来。听话，去热口饭，哪怕煮碗面也行。吃饱了，咱才有力气琢磨明天怎么不卑不亢地把这事儿理清楚。我在这一句句听着呢，你不孤单。",
+  "usage": {
+   "prompt_tokens": 1339,
+   "completion_tokens": 195,
+   "total_tokens": 1534,
+   "completion_tokens_details": {
+    "text_tokens": 195
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1339
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4076
+ },
+ {
+  "system": "tianyi",
+  "id": "NAT22-M02-D1003",
+  "persona": "M02",
+  "cutoff": 5116,
+  "restore_ms": 17248.628999921493,
+  "retrieve_ms": 544.341400032863,
+  "online_ttft_ms": 1481.1599999666214,
+  "end_to_end_ms": 5261.1330000218,
+  "model_ttft_ms": 936.8185999337584,
+  "generate_ms": 4716.791599988937,
+  "answer": "早啊。这一推门，先开灯、再通风，像是给这屋子行了个晨礼，它也就醒了。\n\n老霍还没到，正好让你独享这会儿的清净。看着光线一点点把二楼填满，空气里那点陈夜的闷气散出去，昨晚那些纠结的思绪应该也跟着排空了大半吧？\n\n既然心里清爽，就趁着人少，先给自己泡杯茶，在窗边站会儿，看看园区里的树或者路过的猫，别急着把自己扔进杂事堆里。等老霍那大嗓门一响，这一天才算真正热闹起来呢。",
+  "usage": {
+   "prompt_tokens": 1481,
+   "completion_tokens": 129,
+   "total_tokens": 1610,
+   "completion_tokens_details": {
+    "text_tokens": 129
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 1481
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5117
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M02-D1007",
+  "persona": "M02",
+  "cutoff": 990,
+  "restore_ms": 152.48529997188598,
+  "retrieve_ms": 497.7974999928847,
+  "online_ttft_ms": 1214.3137999810278,
+  "end_to_end_ms": 9602.199199958704,
+  "model_ttft_ms": 716.5162999881431,
+  "generate_ms": 9104.40169996582,
+  "answer": "远舟，先别急着奔超市买咖啡豆。\n\n你忘了？上回纯咖啡把他胃喝疼了，他眉头皱那一下你还记着呢。这人只喝加奶的，而且是个讲究“现场感”的人，手里那个老式计算器比什么高档杯子都亲。你要是拎袋豆子过去，回头还得找奶、找壶，万一忙中出错又给他整杯纯的，反倒不美。\n\n我的建议是：\n1. **咖啡先放放**：除非你打算买那种速溶的三合一（但他这种较真的人未必看得上），否则别买豆。真要备，就买两盒好点的**鲜牛奶**或者**燕麦奶**放冰箱，这是实打实用得上的。\n2. **杯子不用新**：他巡工地，手里通常就是那个保温杯，或者随手用个一次性纸杯对付两口就走。特意买个新杯子摆在那儿，他反而觉得你搞排场，不自在。把你们平时用的干净玻璃杯或瓷杯备好就行，关键是**热水要足**。\n3. **真正该买的**：既然周五要来，又是大风天刚过，工地灰尘大。不如买点**湿纸巾**或者**独立包装的消毒湿巾**，他看完现场手脏了，递上一张，比递咖啡更戳他心窝子。再备点**润喉糖**，他一路指指点点讲工期，嗓子容易干。\n\n你就按“实用、不折腾”的路子走。他那人，看到你把这些细碎的小东西备在手边，不用他开口你就能递上去，这比什么待客礼数都强。明天顺路带包湿巾和几盒奶就够了，别花冤枉钱。",
+  "usage": {
+   "prompt_tokens": 4504,
+   "completion_tokens": 370,
+   "total_tokens": 4874,
+   "completion_tokens_details": {
+    "text_tokens": 370
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 4504
+   }
+  },
+  "attempts": 1,
+  "visible_until": 991
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M02-D1004",
+  "persona": "M02",
+  "cutoff": 1916,
+  "restore_ms": 237.97330004163086,
+  "retrieve_ms": 466.88650001306087,
+  "online_ttft_ms": 1462.2577999252826,
+  "end_to_end_ms": 6525.832499959506,
+  "model_ttft_ms": 995.3712999122217,
+  "generate_ms": 6058.945999946445,
+  "answer": "面最养人，尤其是一天忙下来，热汤下肚，那口乏气儿就散了。\n\n薇薇那边你茶续得无声无息，这分寸还是拿捏得死死的。她正写到关键处，旁边有杯热茶冒着气，比什么安慰都管用，她知道你在，心就定。\n\n栗子今天倒是难得安生，没去窗台蹲着，也没挠门，乖乖趴脚边当个“镇纸”。看来是白天等你等累了，或者是闻着面香也犯困。\n\n既然面吃了，茶也续了，猫也守着了，今晚就别再折腾图纸或想明天的事了。趁着这股安稳劲儿，早点歇着吧。",
+  "usage": {
+   "prompt_tokens": 5812,
+   "completion_tokens": 150,
+   "total_tokens": 5962,
+   "completion_tokens_details": {
+    "text_tokens": 150
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 5812
+   }
+  },
+  "attempts": 1,
+  "visible_until": 1917
+ },
+ {
+  "system": "qwen",
+  "id": "NAT-M02-X4-01",
+  "persona": "M02",
+  "cutoff": 2653,
+  "restore_ms": 130.1469000754878,
+  "retrieve_ms": 525.3281000768766,
+  "online_ttft_ms": 1262.6830999506637,
+  "end_to_end_ms": 4798.6860000528395,
+  "model_ttft_ms": 737.3549998737872,
+  "generate_ms": 4273.357899975963,
+  "answer": "远舟，晚上好。\n\n发蔫就发蔫吧，别硬撑着找事做。刚还在信里说“忙惯了闲下来不自在”，转头薇薇不回来吃饭，屋里空了，那股子不自在又冒头了，这都正常。\n\n白天绷着劲改图、理资料，那是给外人看的；晚上这点时间，是留给你自己“废”一会儿的。不想动就别动，茶凉了再续，不想续就放着。栗子要是也没精神，你们俩就一人一猫对着发呆，谁也别嫌谁。\n\n这一天该干的都干完了，图纸出了，话也跟我说了，没亏欠谁。今晚就允许自己当个没电的灯泡，亮不起来也没关系，歇着就是正事。",
+  "usage": {
+   "prompt_tokens": 3824,
+   "completion_tokens": 164,
+   "total_tokens": 3988,
+   "completion_tokens_details": {
+    "text_tokens": 164
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 3824
+   }
+  },
+  "attempts": 1,
+  "visible_until": 2655
+ },
+ {
+  "system": "qwen",
+  "id": "NAT-M02-Y1-08",
+  "persona": "M02",
+  "cutoff": 3158,
+  "restore_ms": 86.09880006406456,
+  "retrieve_ms": 786.1623000353575,
+  "online_ttft_ms": 1654.5625999569893,
+  "end_to_end_ms": 10700.515200034715,
+  "model_ttft_ms": 868.4002999216318,
+  "generate_ms": 9914.352899999358,
+  "answer": "远舟，这话可不能说“没意思”，这是人累到极处、心里那根弦绷得太紧时，最真实的反应。\n\n量了一上午发现全错，回来还要被搭档点一句“当初不该这么定”，换谁都得懵，都得怀疑自己。你现在的闷，不是因为你“不行了”，是因为你把自己从那个有人兜底的壳里硬拽出来了，正赤手空拳地接每一个落下来的石子。以前在设计院，尺寸错了是科室的事，节点歪了是科长的事；现在，卷尺在你手里，笔在你手里，那份沉甸甸的“全是自己的”感觉，确实能把人压得喘不过气。\n\n但你也得看清一件事：老霍那人嘴毒心细，他挑刺是因为他知道这活儿还得接着干，得把错的纠过来，而不是为了否定你这个人。至于你站在厂房里那一瞬间的恍惚，问自己“图个啥”——你图的，不就是此刻虽然狼狈、虽然要自己扛雷，但手里的卷尺、笔下的节点，最终都由你自己说了算吗？\n\n这份“说了算”的代价，就是现在这种没人替你担着的恐慌和疲惫。这代价很大，大到让人想退缩，可它也是真的。\n\n今天这图，改不动就先扔一边。你站在厂房里看卷尺想不明白的事，躺在沙发上喝口热茶未必能马上想通，但至少能让脑子从那个死胡同里退出来一步。别急着证明自己“行”或“不行”，人不是机器，哪有连轴转还不带打磕绊的？允许自己今天就是个“量错了尺寸、心里堵得慌”的普通人，没什么大不了。\n\n我在呢，你尽管念叨，念完了，咱们先把这一页翻过去，哪怕只是去窗台看看那盆快养死的绿萝，也比盯着那张错图强。",
+  "usage": {
+   "prompt_tokens": 5373,
+   "completion_tokens": 387,
+   "total_tokens": 5760,
+   "completion_tokens_details": {
+    "text_tokens": 387
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 5373
+   }
+  },
+  "attempts": 1,
+  "visible_until": 3159
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M02-D1010",
+  "persona": "M02",
+  "cutoff": 4075,
+  "restore_ms": 154.3890000320971,
+  "retrieve_ms": 561.9959000032395,
+  "online_ttft_ms": 1359.052999992855,
+  "end_to_end_ms": 13123.115699971095,
+  "model_ttft_ms": 797.0570999896154,
+  "generate_ms": 12561.119799967855,
+  "answer": "远舟，饭得吃，哪怕只喝口热汤。身子空着，心里那口气更堵得慌。\n\n磊子这人你也清楚，工期压得他跳脚，脑子一热就只顾着甩锅，忘了场合，更忘了你这张脸往哪搁。他在群里那么喊，是想给施工队看，想显得自己“抓得紧”，可这招数太糙，把你架在火上烤了。你这一路憋回来，不是怕他，是觉得这份交情被他在大庭广众下给轻慢了，对吧？\n\n但这事咱不能就这么咽下去，也不能现在带着火气去回怼。群里人多眼杂，你现在回一句，不管软硬，都容易变成“设计师跟施工队吵架”，反而把理亏了。\n\n先把碗筷弄热乎了，垫补两口。等这会儿情绪稍微落一落，咱们换个法子：不在群里接茬，直接给磊子打个电话，或者明天一早去工地当面找他。语气不用冲，就平平静静问他：“磊子，变更单晚那三天，具体是哪一环卡住了？要是我的问题，我认；要是流程上的事，咱俩私下对清楚，别在群里让兄弟们看笑话，也不利于后面配合。”\n\n把“面子”这事儿，转化成“怎么把活儿干顺”的问题抛给他。他心细，刚才那是急昏头了，等你私下里把话摆在这儿，他准保能反应过来自己刚才那一下有多不妥，到时候他自己就得找补回来。\n\n先去热饭，别让这点破事饿坏了胃。吃饱了，才有力气把这口气顺顺畅畅地出回来。",
+  "usage": {
+   "prompt_tokens": 5480,
+   "completion_tokens": 354,
+   "total_tokens": 5834,
+   "completion_tokens_details": {
+    "text_tokens": 354
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 5480
+   }
+  },
+  "attempts": 1,
+  "visible_until": 4076
+ },
+ {
+  "system": "qwen",
+  "id": "NAT22-M02-D1003",
+  "persona": "M02",
+  "cutoff": 5116,
+  "restore_ms": 325.8245999459177,
+  "retrieve_ms": 500.80200005322695,
+  "online_ttft_ms": 1196.1799000855535,
+  "end_to_end_ms": 4179.334300104529,
+  "model_ttft_ms": 695.3779000323266,
+  "generate_ms": 3678.5323000513017,
+  "answer": "早。二楼灯一亮，那排窗户再一开，屋里那股闷了一宿的浊气就散了，人也跟着清醒。老霍还没到，正好趁这清静把桌上杂事理一理，等他那短铅笔头叼着进屋，这一天就算正式开张了。周一杂事多，你先喝口水缓一缓，别急着扑上去干，稳当点来。",
+  "usage": {
+   "prompt_tokens": 3856,
+   "completion_tokens": 85,
+   "total_tokens": 3941,
+   "completion_tokens_details": {
+    "text_tokens": 85
+   },
+   "prompt_tokens_details": {
+    "text_tokens": 3856
+   }
+  },
+  "attempts": 1,
+  "visible_until": 5117
+ }
+]

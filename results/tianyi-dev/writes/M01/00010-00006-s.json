@@ -1,0 +1,23 @@
+{
+ "start": 7,
+ "end": 10,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只名叫汤团的宠物"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户九点多刚接班上夜班时感到非常困倦"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户上夜班时闻到了窗外的烧烤味"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户的宠物汤团在用户上夜班时趴在脚边陪伴"
+  }
+ ],
+ "summary": ""
+}

@@ -1,0 +1,780 @@
+[
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 658,
+   "completion_tokens": 33,
+   "total_tokens": 691
+  },
+  "elapsed_ms": 1540.1265999535099
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 8,
+   "completion_tokens": 0,
+   "total_tokens": 8
+  },
+  "status": 200,
+  "elapsed_ms": 177.38420004025102
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 9,
+   "completion_tokens": 0,
+   "total_tokens": 9
+  },
+  "status": 200,
+  "elapsed_ms": 197.7154000196606
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 695,
+   "completion_tokens": 17,
+   "total_tokens": 712
+  },
+  "elapsed_ms": 436.07530009467155
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 710,
+   "completion_tokens": 32,
+   "total_tokens": 742
+  },
+  "elapsed_ms": 700.2991000190377
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 12,
+   "completion_tokens": 0,
+   "total_tokens": 12
+  },
+  "status": 200,
+  "elapsed_ms": 199.28739999886602
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 10,
+   "completion_tokens": 0,
+   "total_tokens": 10
+  },
+  "status": 200,
+  "elapsed_ms": 190.41770009789616
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 779,
+   "completion_tokens": 51,
+   "total_tokens": 830
+  },
+  "elapsed_ms": 1020.6946999533102
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 18,
+   "completion_tokens": 0,
+   "total_tokens": 18
+  },
+  "status": 200,
+  "elapsed_ms": 208.3371999906376
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 22,
+   "completion_tokens": 0,
+   "total_tokens": 22
+  },
+  "status": 200,
+  "elapsed_ms": 197.98649998847395
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 856,
+   "completion_tokens": 36,
+   "total_tokens": 892
+  },
+  "elapsed_ms": 689.6015999373049
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 12,
+   "completion_tokens": 0,
+   "total_tokens": 12
+  },
+  "status": 200,
+  "elapsed_ms": 191.66190002579242
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 15,
+   "completion_tokens": 0,
+   "total_tokens": 15
+  },
+  "status": 200,
+  "elapsed_ms": 199.7705000685528
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 785,
+   "completion_tokens": 17,
+   "total_tokens": 802
+  },
+  "elapsed_ms": 524.4363000383601
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 85
+  },
+  "status": 200,
+  "elapsed_ms": 212.717599933967
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 60
+  },
+  "status": 200,
+  "elapsed_ms": 192.04409990925342
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 2995,
+   "total_tokens": 2995
+  },
+  "status": 200,
+  "elapsed_ms": 220.83040000870824
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 60
+  },
+  "status": 200,
+  "elapsed_ms": 205.41639998555183
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 2859,
+   "total_tokens": 2859
+  },
+  "status": 200,
+  "elapsed_ms": 175.8160999743268
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 55
+  },
+  "status": 200,
+  "elapsed_ms": 162.41970006376505
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 59
+  },
+  "status": 200,
+  "elapsed_ms": 168.57870004605502
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 2760,
+   "total_tokens": 2760
+  },
+  "status": 200,
+  "elapsed_ms": 233.39149996172637
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 69
+  },
+  "status": 200,
+  "elapsed_ms": 170.7147000124678
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 3874,
+   "total_tokens": 3874
+  },
+  "status": 200,
+  "elapsed_ms": 217.09719998762012
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 79
+  },
+  "status": 200,
+  "elapsed_ms": 173.88950008898973
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 3554,
+   "total_tokens": 3554
+  },
+  "status": 200,
+  "elapsed_ms": 181.77649995777756
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 64
+  },
+  "status": 200,
+  "elapsed_ms": 170.51139997784048
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 61
+  },
+  "status": 200,
+  "elapsed_ms": 171.39879998285323
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 2481,
+   "total_tokens": 2481
+  },
+  "status": 200,
+  "elapsed_ms": 166.09339998103678
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1798,
+   "completion_tokens": 46,
+   "total_tokens": 1844
+  },
+  "elapsed_ms": 950.7764999289066
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 17,
+   "completion_tokens": 0,
+   "total_tokens": 17
+  },
+  "status": 200,
+  "elapsed_ms": 176.2483000056818
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 12,
+   "completion_tokens": 0,
+   "total_tokens": 12
+  },
+  "status": 200,
+  "elapsed_ms": 162.29070001281798
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 14,
+   "completion_tokens": 0,
+   "total_tokens": 14
+  },
+  "status": 200,
+  "elapsed_ms": 180.64709997270256
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1758,
+   "completion_tokens": 42,
+   "total_tokens": 1800
+  },
+  "elapsed_ms": 1007.129600038752
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 15,
+   "completion_tokens": 0,
+   "total_tokens": 15
+  },
+  "status": 200,
+  "elapsed_ms": 192.16490001417696
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 15,
+   "completion_tokens": 0,
+   "total_tokens": 15
+  },
+  "status": 200,
+  "elapsed_ms": 193.84439999703318
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 13,
+   "completion_tokens": 0,
+   "total_tokens": 13
+  },
+  "status": 200,
+  "elapsed_ms": 199.30919993203133
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1761,
+   "completion_tokens": 44,
+   "total_tokens": 1805
+  },
+  "elapsed_ms": 887.6316000241786
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 16,
+   "completion_tokens": 0,
+   "total_tokens": 16
+  },
+  "status": 200,
+  "elapsed_ms": 217.60420000646263
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 17,
+   "completion_tokens": 0,
+   "total_tokens": 17
+  },
+  "status": 200,
+  "elapsed_ms": 159.80440005660057
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1575,
+   "completion_tokens": 116,
+   "total_tokens": 1691
+  },
+  "elapsed_ms": 1394.3368000909686
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 16,
+   "completion_tokens": 0,
+   "total_tokens": 16
+  },
+  "status": 200,
+  "elapsed_ms": 200.27279993519187
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 16,
+   "completion_tokens": 0,
+   "total_tokens": 16
+  },
+  "status": 200,
+  "elapsed_ms": 200.46239998191595
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 17,
+   "completion_tokens": 0,
+   "total_tokens": 17
+  },
+  "status": 200,
+  "elapsed_ms": 182.2702999925241
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 26,
+   "completion_tokens": 0,
+   "total_tokens": 26
+  },
+  "status": 200,
+  "elapsed_ms": 160.93909996561706
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 25,
+   "completion_tokens": 0,
+   "total_tokens": 25
+  },
+  "status": 200,
+  "elapsed_ms": 202.45179999619722
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 23,
+   "completion_tokens": 0,
+   "total_tokens": 23
+  },
+  "status": 200,
+  "elapsed_ms": 176.35119997430593
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 14,
+   "completion_tokens": 0,
+   "total_tokens": 14
+  },
+  "status": 200,
+  "elapsed_ms": 178.90069994609803
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1514,
+   "completion_tokens": 44,
+   "total_tokens": 1558
+  },
+  "elapsed_ms": 846.8320000683889
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 11,
+   "completion_tokens": 0,
+   "total_tokens": 11
+  },
+  "status": 200,
+  "elapsed_ms": 209.08180007245392
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 14,
+   "completion_tokens": 0,
+   "total_tokens": 14
+  },
+  "status": 200,
+  "elapsed_ms": 179.33680000714958
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "model": "BAAI/bge-large-zh-v1.5",
+  "usage": {
+   "prompt_tokens": 14,
+   "completion_tokens": 0,
+   "total_tokens": 14
+  },
+  "status": 200,
+  "elapsed_ms": 204.0842000860721
+ },
+ {
+  "system": "tianyi",
+  "phase": "retrieve",
+  "module": "topic_extract",
+  "model": "qwen3.6-flash",
+  "usage": {
+   "prompt_tokens": 1710,
+   "completion_tokens": 17,
+   "total_tokens": 1727
+  },
+  "elapsed_ms": 620.4952999250963
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 82
+  },
+  "status": 200,
+  "elapsed_ms": 164.7005999693647
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 13315,
+   "total_tokens": 13315
+  },
+  "status": 200,
+  "elapsed_ms": 298.04170003626496
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 82
+  },
+  "status": 200,
+  "elapsed_ms": 153.6060000071302
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 80
+  },
+  "status": 200,
+  "elapsed_ms": 190.65980007871985
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 14311,
+   "total_tokens": 14311
+  },
+  "status": 200,
+  "elapsed_ms": 342.0940999640152
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 326
+  },
+  "status": 200,
+  "elapsed_ms": 203.32209998741746
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 70
+  },
+  "status": 200,
+  "elapsed_ms": 218.3021999662742
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 11588,
+   "total_tokens": 11588
+  },
+  "status": 200,
+  "elapsed_ms": 418.03399997297674
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 214
+  },
+  "status": 200,
+  "elapsed_ms": 183.5527999792248
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 177
+  },
+  "status": 200,
+  "elapsed_ms": 226.79650003556162
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 23233,
+   "total_tokens": 23233
+  },
+  "status": 200,
+  "elapsed_ms": 418.80520002450794
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 79
+  },
+  "status": 200,
+  "elapsed_ms": 190.19009999465197
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 16216,
+   "total_tokens": 16216
+  },
+  "status": 200,
+  "elapsed_ms": 354.0116000222042
+ },
+ {
+  "system": "qwen",
+  "phase": "restore",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 81
+  },
+  "status": 200,
+  "elapsed_ms": 176.08550004661083
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-embedding",
+  "usage": {
+   "total_tokens": 67
+  },
+  "status": 200,
+  "elapsed_ms": 255.55609993170947
+ },
+ {
+  "system": "qwen",
+  "phase": "retrieve",
+  "model": "qwen3.7-text-rerank",
+  "usage": {
+   "prompt_tokens": 11156,
+   "total_tokens": 11156
+  },
+  "status": 200,
+  "elapsed_ms": 255.43719995766878
+ }
+]

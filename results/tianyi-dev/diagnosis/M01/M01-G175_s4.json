@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G175/s4",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户被田恬借了一块软木瑜伽砖在家练习",
+     "用户的猫汤团抓坏了田恬的瑜伽砖"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

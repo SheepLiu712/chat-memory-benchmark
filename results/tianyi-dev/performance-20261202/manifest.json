@@ -1,0 +1,20 @@
+{
+  "agent_source_commit": "82caa789e183a59015bc4c8970619eef25800f3a",
+  "source_note": "选用与原适配器接口兼容的旧策略源码；不宣称已追溯出历史质量运行的准确提交。",
+  "benchmark_commit": "7a917c2f29fcff1bc596d78390b92e3341decdfe",
+  "reply_model": "qwen3.5-plus",
+  "temperature": 0,
+  "max_tokens": 700,
+  "stream": true,
+  "sampling": "12道事实题+每人物6道自然A层题，共24道，每套系统运行一次；不估计全量或并发分布。",
+  "index_restore": "旧策略复用冻结维护候选，Qwen文档嵌入可复用缓存；恢复耗时单列，不作为冷写入成本。",
+  "retrieval": "索引就绪后计时；查询嵌入强制真实调用，历史文档缓存仅供恢复；首批完成题曾每题清空缓存，同样无查询缓存。",
+  "answer": "相同模型相同参数，流式实测首个非空正文；不重新判分，不覆盖历史质量记录。",
+  "ordering": "按人物、策略、截止点串行；供应商缓存可能生效，无本地回复缓存。",
+  "config_sha256": "d6ccb57a9f40a1ed4812bade7f67db262719553d290b63a375ef5c354ec8b723",
+  "interruption": "首次补测在历史索引恢复阶段调用硅基流动超时；已保存5个完成样本，修正恢复时保留文档缓存后继续，不删除完成结果。",
+  "natural_protocol": "正式自然样本回放题目tail，查询visible_until=cutoff+tail长度，完成后rewind；先前未回放tail的记录单列exploratory，不进入正式汇总。",
+  "cost_scope": "正式在线检索与回复费用按重测的12道自然A层题配对汇总；事实题用于延迟，首次调用账本未带题号，保留exploratory-calls而不强行分摊。",
+  "historical_failed_writes": "恢复时保留原write-errors/M02/2143和3577的未索引状态，不重试这些既有失败或补造向量。此恢复不测冷写入。",
+  "finished_on": null
+}

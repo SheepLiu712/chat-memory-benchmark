@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "NAT-M01-X2-04",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户的生日是 4 月 17 日",
+     "用户今天去人事部门修正了入职表格中错误的生日信息"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

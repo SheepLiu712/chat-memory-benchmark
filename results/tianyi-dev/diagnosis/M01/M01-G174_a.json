@@ -1,0 +1,21 @@
+{
+ "version": 3,
+ "id": "M01-G174/a",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "我答应请他喝一周冰可乐，周一到周五每天一罐，三块一罐",
+     "我从下周一才开始请，这几天先让他馋着"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

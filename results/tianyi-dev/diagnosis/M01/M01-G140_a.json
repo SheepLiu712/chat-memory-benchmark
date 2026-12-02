@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "M01-G140/a",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "对了罗姐这周五要去区里开会，窗口那天由我一个人盯一整天"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "start": 11,
+ "end": 26,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户住在六楼且没有电梯"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户养了一只叫汤团的猫"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户喜欢老幺面馆的热米皮加花生浆稀饭"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户下夜班后被楼上装修电钻声吵醒"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户用挂面和鸡蛋做了早饭"
+  }
+ ],
+ "summary": ""
+}

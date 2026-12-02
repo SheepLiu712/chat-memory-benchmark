@@ -1,0 +1,22 @@
+{
+ "version": 3,
+ "id": "M01-G175/b",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": true,
+    "quotes": [
+     "我把瑜伽砖放猫爬架旁边，汤团拿它当磨爪垫抓出了好几道印",
+     "周六就要还了",
+     "还的时候主动提一句，说被猫挠了"
+    ]
+   },
+   "source_batches": {
+    "supported": false,
+    "quotes": []
+   },
+   "stage": "提示已有必要信息，回复失分"
+  }
+ ]
+}

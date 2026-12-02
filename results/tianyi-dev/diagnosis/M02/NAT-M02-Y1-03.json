@@ -1,0 +1,20 @@
+{
+ "version": 3,
+ "id": "NAT-M02-Y1-03",
+ "findings": [
+  {
+   "k": 0,
+   "prompt": {
+    "supported": false,
+    "quotes": []
+   },
+   "source_batches": {
+    "supported": true,
+    "quotes": [
+     "用户整理了设计院离职时的交接清单发现门禁卡未还记录"
+    ]
+   },
+   "stage": "已存但没召回"
+  }
+ ]
+}

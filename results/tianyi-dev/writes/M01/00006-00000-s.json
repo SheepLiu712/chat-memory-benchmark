@@ -1,0 +1,27 @@
+{
+ "start": 1,
+ "end": 6,
+ "candidates": [
+  {
+   "kind": "user_fact",
+   "content": "用户习惯每年阳历四月十七过生日"
+  },
+  {
+   "kind": "user_fact",
+   "content": "用户有一只叫汤团的猫"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天站了一整天导致腿非常累"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今天和爸爸通话得知他搬东西腰疼被妈妈骂"
+  },
+  {
+   "kind": "interaction_event",
+   "content": "用户今晚想吃微麻的火锅"
+  }
+ ],
+ "summary": ""
+}
